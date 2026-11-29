@@ -1,0 +1,17 @@
+# Cloudflare Pages — bindings do projeto de leis.
+# Nenhuma chave/token deve ser colocada aqui.
+# Este arquivo é a fonte de verdade dos bindings: o que estiver só no painel
+# é sobrescrito a cada deploy.
+
+name = "leis-pinheiro"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "public"
+
+# Mesmo banco D1 do Mapa Cidadão (tabelas de leis + tabelas mapa_*).
+[[d1_databases]]
+binding = "DB"
+database_name = "mapa-cidadao"
+database_id = "3257a056-5674-4556-91f5-34bc608d6f42"
+
+# O R2 deste projeto é lido por URL pública (PDFs), não por binding:
+# https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev
