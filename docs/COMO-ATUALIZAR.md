@@ -84,14 +84,15 @@ git commit -m "Atualiza dados e acervo"
 git push origin main
 ```
 
-O GitHub Actions executa o `gen.py`, constrói com Hugo e publica no Pages.
+O Cloudflare Pages recebe o push na `main`, executa o build configurado para o projeto
+e publica o site.
 
 ## 6. Validar
 
 ```bash
-curl -I https://leis.sivaldodavi.com.br/
-curl -I https://leis.sivaldodavi.com.br/proposicoes/moc-059-2026/
-curl -I https://leis.sivaldodavi.com.br/dados/camara.json
+curl -I https://leis-pinheiro-ema.pages.dev/
+curl -I https://leis-pinheiro-ema.pages.dev/proposicoes/moc-059-2026/
+curl -I https://leis-pinheiro-ema.pages.dev/dados/camara.json
 ```
 
 Confira também:
@@ -99,7 +100,7 @@ Confira também:
 - uma página de norma com PDF;
 - uma sessão com votação;
 - um perfil de vereador;
-- o workflow em **Actions → Publicar site**.
+- o deployment mais recente no projeto **Cloudflare Pages → leis-pinheiro**.
 
 ## 7. Reverter
 

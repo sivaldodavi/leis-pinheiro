@@ -2,7 +2,7 @@
 
 ## Visão geral
 
-O projeto é um site estático gerado a partir de um banco SQLite. Não há backend em produção: o GitHub Pages serve HTML, CSS, imagens e JSONs estáticos; os PDFs são servidos pelo Cloudflare R2.
+O projeto é um site estático gerado a partir de um banco SQLite. Não há backend em produção: o Cloudflare Pages serve HTML, CSS, imagens e JSONs estáticos; os PDFs são servidos pelo Cloudflare R2.
 
 ```mermaid
 flowchart TB
@@ -22,7 +22,7 @@ flowchart TB
     G --> I
     H --> I
     I --> J[public/]
-    J --> K[GitHub Pages]
+    J --> K[Cloudflare Pages]
     E --> L[URLs dos PDFs]
     L --> M[Cloudflare R2]
 ```
@@ -38,7 +38,7 @@ flowchart TB
 | `layouts/` | Templates do site |
 | `static/` | CSS, imagens, fotos, cards Open Graph e JSONs públicos em `static/dados/` |
 | `og.py` | Geração dos cards Open Graph a partir de fotos e metadados |
-| `.github/workflows/pages.yml` | Pipeline de geração, build e publicação |
+| `wrangler.toml` | Configuração do Cloudflare Pages e binding D1 |
 | Cloudflare R2 | Armazenamento e entrega dos PDFs |
 
 ## Fluxo de geração
@@ -55,7 +55,7 @@ flowchart TB
    - `data/*.json`
    - `static/dados/*.json`
 5. O Hugo lê `content/`, `data/`, `layouts/` e `static/` e gera `public/`.
-6. O GitHub Actions publica `public/` no Pages.
+6. O Cloudflare Pages publica `public/` a partir da branch `main`.
 
 O `gen.py` é idempotente: pode ser executado novamente sobre o mesmo banco. Páginas geradas são recriadas; páginas editoriais não são apagadas.
 
@@ -106,18 +106,9 @@ https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/relatorios/relatorio_N.pdf
 
 ## Build e publicação
 
-O workflow `.github/workflows/pages.yml`:
-
-1. baixa o repositório;
-2. instala Python 3.12;
-3. executa `python3 gen.py` com `LEIS_BASE` e `LEIS_DB` apontando para o checkout;
-4. configura o Pages;
-5. instala Hugo Extended 0.154.5;
-6. executa `hugo --minify`;
-7. envia `public/` como artefato;
-8. publica no ambiente `github-pages`.
-
-O domínio personalizado `leis.sivaldodavi.com.br` é configurado no repositório; o HTTPS é emitido pelo GitHub Pages. O PDF não entra no checkout do build.
+O repositório está conectado ao projeto `leis-pinheiro` do Cloudflare Pages, que publica
+em <https://leis-pinheiro-ema.pages.dev/> a partir da branch `main`. O PDF não entra no
+checkout do build.
 
 ## Decisões de arquitetura
 

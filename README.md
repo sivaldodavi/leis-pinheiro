@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://leis.sivaldodavi.com.br/"><strong>Site</strong></a> ·
-  <a href="https://leis.sivaldodavi.com.br/normas/">Leis</a> ·
-  <a href="https://leis.sivaldodavi.com.br/proposicoes/">Proposições</a> ·
-  <a href="https://leis.sivaldodavi.com.br/sessoes/">Sessões</a> ·
-  <a href="https://leis.sivaldodavi.com.br/votacoes/">Votações</a> ·
-  <a href="https://leis.sivaldodavi.com.br/vereadores/">Vereadores</a> ·
-  <a href="https://leis.sivaldodavi.com.br/estatisticas/">Estatísticas</a>
+  <a href="https://leis-pinheiro-ema.pages.dev/"><strong>Site</strong></a> ·
+  <a href="https://leis-pinheiro-ema.pages.dev/normas/">Leis</a> ·
+  <a href="https://leis-pinheiro-ema.pages.dev/proposicoes/">Proposições</a> ·
+  <a href="https://leis-pinheiro-ema.pages.dev/sessoes/">Sessões</a> ·
+  <a href="https://leis-pinheiro-ema.pages.dev/votacoes/">Votações</a> ·
+  <a href="https://leis-pinheiro-ema.pages.dev/vereadores/">Vereadores</a> ·
+  <a href="https://leis-pinheiro-ema.pages.dev/estatisticas/">Estatísticas</a>
 </p>
 
 <p align="center">
-  <a href="https://leis.sivaldodavi.com.br/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fleis.sivaldodavi.com.br%2F&label=site" alt="Site no ar"></a>
+  <a href="https://leis-pinheiro-ema.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fleis-pinheiro-ema.pages.dev%2F&label=site" alt="Site no ar"></a>
   <img src="https://img.shields.io/badge/Hugo-0.154.5-FF4088?logo=hugo&logoColor=white" alt="Hugo 0.154.5">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white" alt="SQLite">
@@ -29,7 +29,7 @@
 </p>
 
 > [!IMPORTANT]
-> Este é um projeto independente de organização e consulta de dados públicos. **Não é o site oficial da Câmara Municipal de Pinheiro.** Antes de citar uma lei, uma proposição ou um voto, confira a publicação na fonte oficial indicada em [Fontes e dados](https://leis.sivaldodavi.com.br/fontes-e-dados/).
+> Este é um projeto independente de organização e consulta de dados públicos. **Não é o site oficial da Câmara Municipal de Pinheiro.** Antes de citar uma lei, uma proposição ou um voto, confira a publicação na fonte oficial indicada em [Fontes e dados](https://leis-pinheiro-ema.pages.dev/fontes-e-dados/).
 
 ---
 
@@ -37,13 +37,13 @@
 
 | Área | Conteúdo |
 | --- | --- |
-| [Leis e atos](https://leis.sivaldodavi.com.br/normas/) | Normas municipais com ementa, situação, dispositivos e links para o PDF original |
-| [Proposições](https://leis.sivaldodavi.com.br/proposicoes/) | Indicações, moções, requerimentos, projetos e emendas, com autoria e tramitação |
-| [Sessões](https://leis.sivaldodavi.com.br/sessoes/) | Pauta, presença, mesa diretora e votações de cada sessão plenária |
-| [Votações](https://leis.sivaldodavi.com.br/votacoes/) | Resultado e voto nominal de cada vereador |
-| [Vereadores](https://leis.sivaldodavi.com.br/vereadores/) | Perfil, mandatos, produção legislativa, presença e votos |
-| [Estatísticas](https://leis.sivaldodavi.com.br/estatisticas/) | Cruzamentos por tipo, ano, autor, partido, tema e resultado |
-| [Como ler](https://leis.sivaldodavi.com.br/como-ler/) | Glossário e explicação dos verbos e expressões do processo legislativo |
+| [Leis e atos](https://leis-pinheiro-ema.pages.dev/normas/) | Normas municipais com ementa, situação, dispositivos e links para o PDF original |
+| [Proposições](https://leis-pinheiro-ema.pages.dev/proposicoes/) | Indicações, moções, requerimentos, projetos e emendas, com autoria e tramitação |
+| [Sessões](https://leis-pinheiro-ema.pages.dev/sessoes/) | Pauta, presença, mesa diretora e votações de cada sessão plenária |
+| [Votações](https://leis-pinheiro-ema.pages.dev/votacoes/) | Resultado e voto nominal de cada vereador |
+| [Vereadores](https://leis-pinheiro-ema.pages.dev/vereadores/) | Perfil, mandatos, produção legislativa, presença e votos |
+| [Estatísticas](https://leis-pinheiro-ema.pages.dev/estatisticas/) | Cruzamentos por tipo, ano, autor, partido, tema e resultado |
+| [Como ler](https://leis-pinheiro-ema.pages.dev/como-ler/) | Glossário e explicação dos verbos e expressões do processo legislativo |
 
 ## Números do acervo
 
@@ -144,9 +144,8 @@ hugo --minify
 ## Publicação
 
 O repositório está conectado ao Cloudflare Pages; a publicação é iniciada a cada push
-na `main`. O projeto `leis-pinheiro` usa o `wrangler.toml` para declarar a saída
-`public/` e o binding D1. O domínio `leis.sivaldodavi.com.br` é configurado no
-Cloudflare. O site não usa Git LFS nem depende do VPS.
+na `main`. O projeto `leis-pinheiro` publica em
+<https://leis-pinheiro-ema.pages.dev/>. O site não usa Git LFS nem depende do VPS.
 
 ## Fontes e método
 

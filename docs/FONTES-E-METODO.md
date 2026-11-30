@@ -56,16 +56,13 @@ O `gen.py` transforma o banco em:
 - índices de busca;
 - links para os PDFs no R2.
 
-O Hugo consome esse material e gera o site estático. O GitHub Actions executa o processo a cada push.
+O Hugo consome esse material e gera o site estático. O Cloudflare Pages executa o build
+configurado para o projeto a cada push na `main`.
 
 ## Verificações
 
-Antes de publicar, o fluxo verifica:
-
-- execução do `gen.py` sem erro;
-- build do Hugo;
-- publicação do artefato no Pages;
-- disponibilidade do domínio.
+Antes de publicar mudanças de dados, confirme localmente que o `gen.py` e o build do
+Hugo terminam sem erros. Após o push, confira o deployment no Cloudflare Pages.
 
 Verificações manuais recomendadas após mudanças de dados:
 
