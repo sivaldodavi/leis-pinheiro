@@ -30,12 +30,12 @@ import tempfile
 BASE = os.environ.get("LEIS_BASE", "/opt/servidor/src/sites/leis")
 OUT = os.path.join(BASE, "static", "og")
 
-BG = "#F4F1EA"
-INK = "#1A1A1A"
-GREEN = "#1E7B4F"
-MUTED = "#5B5B5B"
-LINE = "#B8B2A3"
-CREAM = "#FBF9F3"
+BG = "#1C1C1A"
+INK = "#EAE6DF"
+GREEN = "#A4A194"
+MUTED = "#A4A194"
+LINE = "#3A3A36"
+CREAM = "#242422"
 
 FONTE = "Liberation Sans, Nimbus Sans, DejaVu Sans, sans-serif"
 
@@ -102,7 +102,7 @@ def moldura(w, h):
 
 
 def marca(x, y, tamanho=20, cor=MUTED):
-    return txt(x, y, "LEIS.SIVALDODAVI.COM.BR", tamanho, "700", cor, espacamento="2")
+    return txt(x, y, "TECNO CIVISMO", tamanho, "700", cor, espacamento="2")
 
 
 def rodape(w, h, rotulo):
@@ -134,7 +134,7 @@ def avatar_svg(x, y, w, h, foto, iniciais):
             partes.append(rect(x, y, w, h, "none", INK, 4))
             return "".join(partes)
     partes.append(rect(x, y, w, h, GREEN))
-    partes.append(txt(x + w / 2, y + h / 2 + h * 0.16, iniciais, int(h * 0.42), "800", "#FFFFFF", "middle"))
+    partes.append(txt(x + w / 2, y + h / 2 + h * 0.16, iniciais, int(h * 0.42), "800", "#1C1C1A", "middle"))
     partes.append(rect(x, y, w, h, "none", INK, 4))
     return "".join(partes)
 
@@ -185,7 +185,7 @@ def card_tipo(e):
         p.append(txt(72, 196 + i * 66, l, 60, "800"))
     base = 196 + len(linhas_nome) * 66 + 26
     for i, l in enumerate(wrap(e.get("o_que_e"), 1000, 26, 4)):
-        p.append(txt(72, base + i * 36, l, 26, "400", "#3A3A3A"))
+        p.append(txt(72, base + i * 36, l, 26, "400", "#A4A194"))
     ys = h - 150
     numeros = []
     if e.get("n_normas"):
@@ -262,7 +262,7 @@ def _resumo_classe(p, a, x, y, largura):
     if not partes:
         return
     for i, l in enumerate(wrap(" · ".join(partes), largura, 20, 1, "600")):
-        p.append(txt(x, y + i * 26, l, 20, "600", "#3A3A3A"))
+        p.append(txt(x, y + i * 26, l, 20, "600", "#A4A194"))
 
 
 def _stats_linha(p, a, x, y, espaco=212, tamanho=46):
@@ -304,7 +304,7 @@ def card_vereador(a, formato):
         if legenda:
             leg = wrap(legenda, 600, 25, 2, "700")
             for i, l in enumerate(leg):
-                p.append(txt(64, y + 42 + i * 30, l, 25, "700", "#3A3A3A"))
+                p.append(txt(64, y + 42 + i * 30, l, 25, "700", "#A4A194"))
             fatos_y = max(fatos_y, y + 42 + len(leg) * 30 + 30)
         # Grade de fatos: nunca encosta no traço nem nos números.
         _desenha_fatos(p, fatos, 64, fatos_y, 300, cols=2, max_linhas=4)
@@ -326,7 +326,7 @@ def card_vereador(a, formato):
         if legenda:
             leg = wrap(legenda, 950, 27, 2, "700")
             for i, l in enumerate(leg):
-                p.append(txt(64, y + 30 + i * 32, l, 27, "700", "#3A3A3A"))
+                p.append(txt(64, y + 30 + i * 32, l, 27, "700", "#A4A194"))
             y += (len(leg) - 1) * 32
         foto_y = y + 70
         p.append(avatar_svg(64, foto_y, 420, 585, a.get("foto"), iniciais(nome)))
@@ -351,7 +351,7 @@ def card_vereador(a, formato):
     if legenda:
         leg = wrap(legenda, 640, 20, 2, "700")
         for i, l in enumerate(leg):
-            p.append(txt(64, y + 28 + i * 24, l, 20, "700", "#3A3A3A"))
+            p.append(txt(64, y + 28 + i * 24, l, 20, "700", "#A4A194"))
         y += (len(leg) - 1) * 24
     hline = max(318, y + 70)
     p.append(linha(64, hline, 700, hline, LINE, 2))
@@ -359,7 +359,7 @@ def card_vereador(a, formato):
     if fatos:
         resumo = " · ".join("%s: %s" % (r, v) for r, v in fatos[:2])
         for l in wrap(resumo, 620, 17, 1, "600"):
-            p.append(txt(64, 512, l, 17, "600", "#3A3A3A"))
+            p.append(txt(64, 512, l, 17, "600", "#A4A194"))
     p.append(avatar_svg(772, 94, 320, 447, a.get("foto"), iniciais(nome)))
     p.append(rodape(w, h, "Perfil do vereador · Leis de Pinheiro"))
     return w, h, "".join(p)
@@ -408,10 +408,14 @@ def main():
 
     autores_path = os.path.join(BASE, "data", "autores.json")
     especies_path = os.path.join(BASE, "data", "especies.json")
-    with open(autores_path, encoding="utf-8") as f:
-        autores = json.load(f)
-    with open(especies_path, encoding="utf-8") as f:
-        especies = json.load(f)
+    autores = []
+    especies = []
+    if only in (None, "v"):
+        with open(autores_path, encoding="utf-8") as f:
+            autores = json.load(f)
+    if only in (None, "tipos"):
+        with open(especies_path, encoding="utf-8") as f:
+            especies = json.load(f)
 
     total = 0
     if only in (None, "site"):

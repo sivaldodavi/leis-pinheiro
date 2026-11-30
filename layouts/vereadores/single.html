@@ -23,10 +23,10 @@
       {{ if $autor.votos }}
       <p class="meta-line"><strong>{{ $autor.votos }}</strong> votos em {{ $autor.ano_tse }}{{ with $autor.situacao_tse_label }} · {{ . }}{{ end }}</p>
       {{ else }}
-      <p class="meta-line" style="color:#5B5B5B">Sem dados eleitorais correspondentes no TSE.</p>
+      <p class="meta-line" style="color:#A4A194">Sem dados eleitorais correspondentes no TSE.</p>
       {{ end }}
-      {{ with $autor.nome_urna }}<p class="meta-line" style="font-size:14px;color:#5B5B5B">Nome de urna: {{ if $autor.nome_urna_igual }}igual ao nome{{ else }}{{ $autor.nome_urna_display }}{{ end }}</p>{{ end }}
-      <p class="meta-line" style="font-size:14px;color:#5B5B5B">
+      {{ with $autor.nome_urna }}<p class="meta-line" style="font-size:14px;color:#A4A194">Nome de urna: {{ if $autor.nome_urna_igual }}igual ao nome{{ else }}{{ $autor.nome_urna_display }}{{ end }}</p>{{ end }}
+      <p class="meta-line" style="font-size:14px;color:#A4A194">
         {{ if gt $autor.n_proposicoes 0 }}{{ $autor.n_proposicoes }} proposições registradas no banco.{{ else }}Nenhuma proposição registrada no banco para este perfil.{{ end }}
       </p>
       {{ partial "share.html" . }}
@@ -133,7 +133,7 @@
         <span class="pill {{ if .eleito }}green{{ else }}amber{{ end }}{{ if .situacao_ajuda }} help{{ end }}"{{ with .situacao_ajuda }} title="{{ . }}"{{ end }}>{{ if .eleito }}Eleito(a){{ else }}{{ .situacao_label }}{{ end }}</span>
       </div>
       <p class="detail">{{ .partido }} · {{ .votos }} votos{{ with .situacao_label }} · {{ . }}{{ end }}</p>
-      {{ if not .nome_tse_igual }}<p class="detail" style="font-size:13px;color:#5B5B5B">Nome no TSE: {{ .nome_tse_display }}</p>{{ end }}
+      {{ if not .nome_tse_igual }}<p class="detail" style="font-size:13px;color:#A4A194">Nome no TSE: {{ .nome_tse_display }}</p>{{ end }}
     </article>
     {{ end }}
   </div>

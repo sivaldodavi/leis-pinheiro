@@ -20,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sivaldodavi/leis/actions/workflows/pages.yml"><img src="https://github.com/sivaldodavi/leis/actions/workflows/pages.yml/badge.svg" alt="Status da publicação"></a>
   <a href="https://leis.sivaldodavi.com.br/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fleis.sivaldodavi.com.br%2F&label=site" alt="Site no ar"></a>
   <img src="https://img.shields.io/badge/Hugo-0.154.5-FF4088?logo=hugo&logoColor=white" alt="Hugo 0.154.5">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Pages">
   <img src="https://img.shields.io/badge/PDFs-Cloudflare%20R2-F38020?logo=cloudflare&logoColor=white" alt="PDFs no Cloudflare R2">
 </p>
 
@@ -75,7 +75,7 @@ flowchart LR
     D --> E[gen.py]
     E --> F[Markdown + JSON]
     F --> G[Hugo]
-    G --> H[GitHub Pages]
+    G --> H[Cloudflare Pages]
     E --> I[Links dos PDFs]
     I --> J[Cloudflare R2]
 ```
@@ -83,7 +83,7 @@ flowchart LR
 1. O banco SQLite reúne normas, dispositivos, proposições, autores, sessões, presenças, votações e votos.
 2. O `gen.py` lê o banco e gera as páginas Markdown, os JSONs públicos e os índices de busca.
 3. O Hugo transforma esse conteúdo no site estático.
-4. O GitHub Actions executa o `gen.py`, constrói o site e publica no GitHub Pages.
+4. O Cloudflare Pages executa o build configurado para o repositório e publica o site.
 5. Os PDFs ficam no Cloudflare R2 e são referenciados por URL pública; não entram no build nem no Git.
 
 ## Estrutura do repositório
@@ -104,7 +104,7 @@ flowchart LR
 ├── gen.py                    # geração do site a partir do SQLite
 ├── og.py                     # geração dos cards Open Graph
 ├── docs/                     # documentação técnica
-└── .github/workflows/pages.yml
+└── wrangler.toml
 ```
 
 Os PDFs **não** ficam no repositório. O acervo está no R2:
@@ -143,14 +143,10 @@ hugo --minify
 
 ## Publicação
 
-O deploy é automático a cada push na `main`:
-
-1. checkout do repositório;
-2. execução do `gen.py` com o banco versionado;
-3. build com Hugo Extended;
-4. publicação do diretório `public/` no GitHub Pages.
-
-O domínio `leis.sivaldodavi.com.br` está configurado no repositório, com HTTPS emitido pelo GitHub Pages. O site não usa Git LFS e não depende do VPS.
+O repositório está conectado ao Cloudflare Pages; a publicação é iniciada a cada push
+na `main`. O projeto `leis-pinheiro` usa o `wrangler.toml` para declarar a saída
+`public/` e o binding D1. O domínio `leis.sivaldodavi.com.br` é configurado no
+Cloudflare. O site não usa Git LFS nem depende do VPS.
 
 ## Fontes e método
 
@@ -175,4 +171,4 @@ A coleta respeita limites de acesso e não contorna bloqueios. Para grandes volu
 
 Feito por **Sivaldo Davi** · [@sivaldodavi.politica](https://www.instagram.com/sivaldodavi.politica/) no Instagram.
 
-Dados públicos da Câmara Municipal de Pinheiro e do TSE. Site construído com Hugo, Python, SQLite, GitHub Pages e Cloudflare R2.
+Dados públicos da Câmara Municipal de Pinheiro e do TSE. Site construído com Hugo, Python, SQLite, Cloudflare Pages e Cloudflare R2.
