@@ -88,20 +88,20 @@ O banco mantém índices de busca textual (`busca_dispositivos*`) e tabelas de n
 O `gen.py` monta os links dos documentos a partir de `PDF_BASE`:
 
 ```python
-PDF_BASE = "https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev/documentos"
+PDF_BASE = "https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos"
 ```
 
 O caminho relativo vem do campo `arquivo_pdf` da proposição ou do arquivo fonte da norma. Exemplo:
 
 ```text
 mocoes/MOC_059_2026.pdf
-→ https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev/documentos/mocoes/MOC_059_2026.pdf
+→ https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos/mocoes/MOC_059_2026.pdf
 ```
 
 Os 300 relatórios de sessões ficam em outra base:
 
 ```text
-https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev/relatorios/relatorio_N.pdf
+https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/relatorios/relatorio_N.pdf
 ```
 
 ## Build e publicação

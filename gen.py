@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 
 BASE = os.environ.get("LEIS_BASE", "/opt/servidor/src/sites/leis")
 DB = os.environ.get("LEIS_DB", "/opt/servidor/data/servicos/leis/legislacao_pinheiro.db")
-PDF_BASE = "https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev/documentos"
+PDF_BASE = "https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos"
 conn = sqlite3.connect(DB)
 conn.row_factory = sqlite3.Row
 c = conn.cursor()

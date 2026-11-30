@@ -109,8 +109,8 @@ flowchart LR
 
 Os PDFs **não** ficam no repositório. O acervo está no R2:
 
-- proposições e normas: `https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev/documentos/`
-- relatórios de sessões: `https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev/relatorios/`
+- proposições e normas: `https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos/`
+- relatórios de sessões: `https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/relatorios/`
 
 ## Documentação
 

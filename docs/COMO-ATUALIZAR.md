@@ -5,7 +5,7 @@
 - Python 3.12+
 - Hugo Extended 0.154.5+
 - Acesso ao repositório `sivaldodavi/leis`
-- Acesso ao bucket R2 `camara-pinheiro` (para novos PDFs)
+- Acesso ao bucket R2 `pinheiro-dados` (para novos PDFs)
 
 ## 1. Atualizar o banco
 
@@ -45,7 +45,7 @@ export RCLONE_CONFIG_R2_ACCESS_KEY_ID="..."
 export RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="..."
 export RCLONE_CONFIG_R2_ENDPOINT="https://SEU_ENDPOINT.r2.cloudflarestorage.com"
 
-rclone copy ./acervo "R2:camara-pinheiro" \
+rclone copy ./acervo "R2:pinheiro-dados" \
   --include "*.pdf" \
   --transfers 12 --checkers 16 \
   --header-upload "Content-Type: application/pdf"
@@ -55,15 +55,15 @@ Preserve a estrutura relativa:
 
 ```text
 acervo/documentos/mocoes/MOC_059_2026.pdf
-→ camara-pinheiro/documentos/mocoes/MOC_059_2026.pdf
+→ pinheiro-dados/documentos/mocoes/MOC_059_2026.pdf
 ```
 
 Verifique a contagem e os tamanhos:
 
 ```bash
 find ./acervo -type f -iname '*.pdf' | wc -l
-rclone lsf R2:camara-pinheiro --recursive --files-only --include '*.pdf' | wc -l
-rclone check ./acervo R2:camara-pinheiro --include '*.pdf' --size-only
+rclone lsf R2:pinheiro-dados --recursive --files-only --include '*.pdf' | wc -l
+rclone check ./acervo R2:pinheiro-dados --include '*.pdf' --size-only
 ```
 
 ## 4. Atualizar os links
@@ -71,7 +71,7 @@ rclone check ./acervo R2:camara-pinheiro --include '*.pdf' --size-only
 O `gen.py` usa:
 
 ```python
-PDF_BASE = "https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev/documentos"
+PDF_BASE = "https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos"
 ```
 
 Se o domínio público do R2 mudar, atualize essa constante e rode o `gen.py` novamente. Os relatórios usam a base `.../relatorios/` e não são gerados pelo `gen.py`.

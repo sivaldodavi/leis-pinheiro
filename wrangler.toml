@@ -7,11 +7,12 @@ name = "leis-pinheiro"
 compatibility_date = "2026-11-01"
 pages_build_output_dir = "public"
 
-# Mesmo banco D1 do Mapa Cidadão (tabelas de leis + tabelas mapa_*).
+# Mesmo banco D1 do Mapa Cidadão (tabelas de leis + tabelas mapa_*),
+# na conta Cloudflare do tecnocivismo.
 [[d1_databases]]
 binding = "DB"
-database_name = "mapa-cidadao"
-database_id = "3257a056-5674-4556-91f5-34bc608d6f42"
+database_name = "pinheiro-dados"
+database_id = "d1e35748-2524-447e-9c0d-090209d44f7d"
 
 # O R2 deste projeto é lido por URL pública (PDFs), não por binding:
-# https://pub-c9e7f83be13a4ced872b3bd4d04c075a.r2.dev
+# https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev
