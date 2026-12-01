@@ -1126,8 +1126,7 @@ for n in normas_rows:
     if not dsps:
         if fonte_ocr_pendente(fonte):
             lines.append(
-                "_Transcrição integral temporariamente indisponível: OCR em revisão "
-                "contra o documento original._"
+                "_Transcrição integral não disponível nesta etapa. Consulte o documento original._"
             )
             lines.append("")
         elif n["texto_integral"] and md_text(n["texto_integral"]):

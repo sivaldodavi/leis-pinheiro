@@ -14,7 +14,7 @@
 | Matérias de sessão | 1.825 |
 | Votações | 416 |
 | Votos nominais | 5.441 |
-| PDFs no R2 | 1.743 |
+| PDFs no R2 | 1.745 |
 
 Período: **27/03/2023 a 25/11/2026**.
 
@@ -74,18 +74,22 @@ Resultado do snapshot:
 
 ## PDFs
 
-O acervo documental tem 1.743 PDFs no Cloudflare R2:
+O acervo documental tem 1.745 PDFs no Cloudflare R2:
 
-- **1.443** documentos de proposições e normas em `documentos/`;
+- **1.445** documentos de proposições e normas em `documentos/`;
 - **300** relatórios de sessões em `relatorios/`.
 
-O site referencia **1.438 URLs únicas** de proposições e normas. Os 300 relatórios estão armazenados, mas não são linkados nas telas do site. Cinco documentos do acervo não aparecem em links no snapshot atual.
+O site referencia **1.440 URLs únicas** de proposições e normas. Os 300 relatórios estão armazenados, mas não são linkados nas telas do site. Cinco documentos do acervo não aparecem em links no snapshot atual.
 
 Os PDFs não são versionados no Git. O `gen.py` monta as URLs a partir de `PDF_BASE`; o restante do acervo é publicado no R2.
 
 ### LDO 2027
 
 A Lei nº 3.001/2026 (LDO do exercício de 2027) está cadastrada com metadados e PDF original no R2. O banco auxiliar foi importado ao D1 em tabelas `ldo_2027_*_ocr`, em estado `ocr_pendente_revisao`. Ele contém 49 programas, 49 descrições, 421 ações e 50 artigos. Como há erros e duplicações na extração, esses textos e números não alimentam as páginas públicas até serem conferidos contra o PDF.
+
+### PPA 2026–2029 e Plano Diretor
+
+Os PDFs originais da Lei nº 2.981/2025 (PPA) e da Lei nº 2.467/2008 (Plano Diretor) estão no R2 e vinculados às páginas do site de leis. O PPA está cadastrado apenas com metadados; seu OCR não foi processado nesta etapa. A transcrição do Plano Diretor permanece oculta e sua revisão fica pendente. Nenhum texto OCR adicional ou dado derivado desses documentos foi inserido no D1.
 
 ## Observações e qualidade
 
