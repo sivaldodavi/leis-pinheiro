@@ -17,6 +17,10 @@ def md_text(s):
     return (s or "").strip()
 
 
+def fonte_ocr_pendente(fonte):
+    return bool(fonte and "pendente_revisao" in (fonte.get("metodo_texto") or ""))
+
+
 def clean_ws(s):
     return re.sub(r"\s+", " ", (s or "")).strip()
 
@@ -973,7 +977,9 @@ for n in normas_rows:
     tipo = n["tipo"]
     tipo_lbl = tipo_label.get(tipo, tipo)
     fonte = fontes.get(n["fonte_id"])
-    dsps = q("SELECT * FROM dispositivos WHERE norma_id=? ORDER BY ordem, id", nid)
+    dsps = [] if fonte_ocr_pendente(fonte) else q(
+        "SELECT * FROM dispositivos WHERE norma_id=? ORDER BY ordem, id", nid
+    )
     arquivo_pdf = n["arquivo_pdf"] if "arquivo_pdf" in n.keys() else None
     normas_list.append({
         "id": nid,
@@ -1015,7 +1021,9 @@ for n in normas_rows:
     tipo = n["tipo"]
     tipo_lbl = tipo_label.get(tipo, tipo)
     fonte = fontes.get(n["fonte_id"])
-    dsps = q("SELECT * FROM dispositivos WHERE norma_id=? ORDER BY ordem, id", nid)
+    dsps = [] if fonte_ocr_pendente(fonte) else q(
+        "SELECT * FROM dispositivos WHERE norma_id=? ORDER BY ordem, id", nid
+    )
     rels = []
     for r in q("SELECT * FROM relacoes WHERE origem=?", nid):
         dest_norma = normas_by_id.get(r["destino"]) if r["destino_no_banco"] else None
@@ -1116,7 +1124,13 @@ for n in normas_rows:
     lines.append("## Dispositivos")
     lines.append("")
     if not dsps:
-        if n["texto_integral"] and md_text(n["texto_integral"]):
+        if fonte_ocr_pendente(fonte):
+            lines.append(
+                "_Transcrição integral temporariamente indisponível: OCR em revisão "
+                "contra o documento original._"
+            )
+            lines.append("")
+        elif n["texto_integral"] and md_text(n["texto_integral"]):
             lines.append("### Texto integral")
             lines.append("")
             lines.append(md_text(n["texto_integral"]))
