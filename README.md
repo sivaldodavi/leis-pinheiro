@@ -47,11 +47,11 @@
 
 ## Números do acervo
 
-Snapshot publicado em **26/11/2026**:
+Snapshot publicado em **01/12/2026**:
 
 | Indicador | Total |
 | --- | ---: |
-| Normas | 108 |
+| Normas | 109 |
 | Dispositivos publicados | 1.252 |
 | Proposições | 1.911 |
 | Autores | 34 |
@@ -61,7 +61,7 @@ Snapshot publicado em **26/11/2026**:
 | Matérias de sessão | 1.825 |
 | Votações | 416 |
 | Votos nominais | 5.441 |
-| PDFs no Cloudflare R2 | 1.742 |
+| PDFs no Cloudflare R2 | 1.743 |
 
 Período coberto: **27/03/2023 a 25/11/2026**.
 
@@ -163,7 +163,7 @@ A coleta respeita limites de acesso e não contorna bloqueios. Para grandes volu
 - Seis matérias com ano inválido ficaram fora de `proposicoes` e estão registradas como exceção.
 - 155 proposições foram criadas a partir de matérias dos relatórios; duas autorias novas ficaram pendentes de revisão.
 - A correspondência entre matérias e proposições é feita por regras e pode exigir conferência manual.
-- 1.437 PDFs de proposições e normas estão linkados no site; os 300 relatórios de sessões estão no R2, mas não são referenciados nas telas.
+- 1.438 PDFs de proposições e normas estão linkados no site; os 300 relatórios de sessões estão no R2, mas não são referenciados nas telas.
 - O projeto não substitui a publicação oficial nem o Diário Oficial.
 
 ## Créditos

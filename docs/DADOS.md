@@ -4,7 +4,7 @@
 
 | Indicador | Total |
 | --- | ---: |
-| Normas | 108 |
+| Normas | 109 |
 | Dispositivos publicados | 1.252 |
 | Proposições | 1.911 |
 | Autores | 34 |
@@ -14,7 +14,7 @@
 | Matérias de sessão | 1.825 |
 | Votações | 416 |
 | Votos nominais | 5.441 |
-| PDFs no R2 | 1.742 |
+| PDFs no R2 | 1.743 |
 
 Período: **27/03/2023 a 25/11/2026**.
 
@@ -74,14 +74,18 @@ Resultado do snapshot:
 
 ## PDFs
 
-O acervo documental tem 1.742 PDFs no Cloudflare R2:
+O acervo documental tem 1.743 PDFs no Cloudflare R2:
 
-- **1.442** documentos de proposições e normas em `documentos/`;
+- **1.443** documentos de proposições e normas em `documentos/`;
 - **300** relatórios de sessões em `relatorios/`.
 
-O site referencia **1.437 URLs únicas** de proposições e normas. Os 300 relatórios estão armazenados, mas não são linkados nas telas do site. Cinco documentos do acervo não aparecem em links no snapshot atual.
+O site referencia **1.438 URLs únicas** de proposições e normas. Os 300 relatórios estão armazenados, mas não são linkados nas telas do site. Cinco documentos do acervo não aparecem em links no snapshot atual.
 
 Os PDFs não são versionados no Git. O `gen.py` monta as URLs a partir de `PDF_BASE`; o restante do acervo é publicado no R2.
+
+### LDO 2027
+
+A Lei nº 3.001/2026 (LDO do exercício de 2027) está cadastrada com metadados e PDF original no R2. O banco auxiliar foi importado ao D1 em tabelas `ldo_2027_*_ocr`, em estado `ocr_pendente_revisao`. Ele contém 49 programas, 49 descrições, 421 ações e 50 artigos. Como há erros e duplicações na extração, esses textos e números não alimentam as páginas públicas até serem conferidos contra o PDF.
 
 ## Observações e qualidade
 
