@@ -46013,7 +46013,7 @@
     "slug": "ind-222-2026",
     "pdf_arquivo": "indicacoes/IND_222_2026.pdf",
     "pdf_url": "https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos/indicacoes/IND_222_2026.pdf",
-    "tem_texto": false,
+    "tem_texto": true,
     "qualidade": {
       "pontuacao": null,
       "nivel": "",
@@ -52596,7 +52596,7 @@
     "slug": "plo-004-2026",
     "pdf_arquivo": "projetos_lei/PLO_004_2026.pdf",
     "pdf_url": "https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos/projetos_lei/PLO_004_2026.pdf",
-    "tem_texto": false,
+    "tem_texto": true,
     "qualidade": {
       "pontuacao": null,
       "nivel": "",
@@ -175013,7 +175013,7 @@
     "slug": "ind-030-2024",
     "pdf_arquivo": "indicacoes/IND_030_2024.pdf",
     "pdf_url": "https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/documentos/indicacoes/IND_030_2024.pdf",
-    "tem_texto": false,
+    "tem_texto": true,
     "qualidade": {
       "pontuacao": null,
       "nivel": "",
