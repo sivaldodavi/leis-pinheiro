@@ -61,10 +61,13 @@
     <h2>Últimas sessões</h2>
     <p>Sessões recentes com presença registrada.</p>
   </div>
-  <div class="panel">
-    <ul>
+  <div class="panel" style="padding:0">
+    <ul class="rel-list" style="margin:0">
       {{ range $autor.ultimas_sessoes }}
-      <li><a href="/sessoes/{{ .slug }}/">Sessão {{ .tipo }} {{ .numero }}/{{ substr .data 0 4 }}</a> — {{ substr .data 8 2 }}/{{ substr .data 5 2 }}/{{ substr .data 0 4 }}</li>
+      <li style="display:flex;justify-content:space-between;gap:12px;align-items:center">
+        <a href="/sessoes/{{ .slug }}/" style="font-weight:700">Sessão {{ .tipo }} {{ .numero }}/{{ substr .data 0 4 }}</a>
+        <span style="color:#A4A194;font-size:13px;font-variant-numeric:tabular-nums">{{ substr .data 8 2 }}/{{ substr .data 5 2 }}/{{ substr .data 0 4 }}</span>
+      </li>
       {{ end }}
     </ul>
   </div>
@@ -215,7 +218,7 @@
   if(!box) return;
   var autorId = parseInt(box.getAttribute('data-autor-id'), 10);
   var props = [];
-  var busca, ftipo, fano, fclasse;
+  var busca, ftipo, fano, fclasse, fdest;
 
   function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!==undefined) e.textContent=txt; return e; }
   function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
@@ -233,19 +236,10 @@
     }
     var c2 = el('div');
     c2.appendChild(el('span','clamp2', p.ementa_limpa || p.ementa_curta || ''));
-    var c3 = el('div','autores');
-    var nomes = p.autores_nomes || [];
-    if(nomes.length){
-      nomes.slice(0,2).forEach(function(n){ c3.appendChild(el('span', null, n)); });
-      if(nomes.length > 2){
-        var m = el('span','mais','+' + (nomes.length-2));
-        m.title = nomes.join(', ');
-        c3.appendChild(m);
-      }
-    } else { c3.appendChild(el('span','plist-sub','Não informada')); }
-    var c4 = el('div');
-    c4.appendChild(el('span','badge-sit ' + (p.situacao_classe || 'off'), p.situacao_label || 'Não informada'));
-    [c1,c2,c3,c4].forEach(function(x){ r.appendChild(x); });
+    var c3 = el('div');
+    c3.appendChild(el('span','badge-sit ' + (p.situacao_classe || 'off'), p.situacao_label || 'Não informada'));
+    if(p.pdf_url){ var pd = el('div'); pd.appendChild(el('a','plist-sub', 'PDF ↗')); pd.firstChild.href = p.pdf_url; pd.firstChild.target = '_blank'; pd.firstChild.rel='noopener'; pd.firstChild.style.color='#A4A194'; pd.firstChild.style.fontWeight='700'; c3.appendChild(pd); }
+    [c1,c2,c3].forEach(function(x){ r.appendChild(x); });
     return r;
   }
 
@@ -253,7 +247,7 @@
     var list = document.getElementById('autor-props-list');
     if(!list) return;
     var q = norm(busca.value.trim());
-    var tipo = ftipo.value, ano = fano.value, classe = fclasse.value;
+    var tipo = ftipo.value, ano = fano.value, classe = fclasse.value, dest = fdest.value;
     list.innerHTML = '';
     var n = 0;
     props.forEach(function(p){
@@ -261,6 +255,7 @@
       if(tipo && (p.especie_rotulo || p.tipo) !== tipo) return;
       if(ano && String(p.ano_label) !== ano) return;
       if(classe && (p.classe_curta || '') !== classe) return;
+      if(dest && (p.destinatarios_nomes||[]).indexOf(dest) === -1) return;
       n++;
       list.appendChild(row(p));
     });
@@ -280,23 +275,26 @@
     var l2 = el('label', null, 'Tipo'); ftipo = el('select'); var o0 = el('option', null, 'Todos'); o0.value=''; ftipo.appendChild(o0);
     var l3 = el('label', null, 'Ano'); fano = el('select'); var o1 = el('option', null, 'Todos'); o1.value=''; fano.appendChild(o1);
     var l4 = el('label', null, 'O que faz'); fclasse = el('select'); var o2 = el('option', null, 'Todas'); o2.value=''; fclasse.appendChild(o2);
-    grid.appendChild(l1); grid.appendChild(l2); grid.appendChild(l3); grid.appendChild(l4); toolbar.appendChild(grid);
-    var types = {}, years = {}, classes = {};
-    props.forEach(function(p){ var t = p.especie_rotulo || p.tipo; if(t) types[t]=1; if(p.ano_label) years[p.ano_label]=1; if(p.classe_curta) classes[p.classe_curta]=1; });
+    var l5 = el('label', null, 'Destinatário'); fdest = el('select'); var o3 = el('option', null, 'Todos'); o3.value=''; fdest.appendChild(o3);
+    grid.appendChild(l1); grid.appendChild(l2); grid.appendChild(l3); grid.appendChild(l4); grid.appendChild(l5); toolbar.appendChild(grid);
+    var types = {}, years = {}, classes = {}, dests = {};
+    props.forEach(function(p){ var t = p.especie_rotulo || p.tipo; if(t) types[t]=1; if(p.ano_label) years[p.ano_label]=1; if(p.classe_curta) classes[p.classe_curta]=1; (p.destinatarios_nomes||[]).forEach(function(d){ if(d) dests[d]=1; }); });
     Object.keys(types).sort().forEach(function(v){ var o=el('option',null,v); o.value=v; ftipo.appendChild(o); });
     Object.keys(years).sort().reverse().forEach(function(v){ var o=el('option',null,v); o.value=v; fano.appendChild(o); });
     Object.keys(classes).sort().forEach(function(v){ var o=el('option',null,v); o.value=v; fclasse.appendChild(o); });
+    Object.keys(dests).sort().forEach(function(v){ var o=el('option',null,v); o.value=v; fdest.appendChild(o); });
 
     box.innerHTML = '';
     box.appendChild(toolbar);
     var plist = el('div','plist');
+    plist.style.setProperty('--cols', '132px minmax(0,1fr) 112px');
     var head = el('div','plist-head');
-    ['Identificação','Ementa','Autoria','Situação'].forEach(function(t){ head.appendChild(el('span',null,t)); });
+    ['Identificação','Ementa','Situação'].forEach(function(t){ head.appendChild(el('span',null,t)); });
     plist.appendChild(head);
     var list = el('div'); list.id = 'autor-props-list';
     plist.appendChild(list);
     box.appendChild(plist);
-    [busca, ftipo, fano, fclasse].forEach(function(x){ x.addEventListener('input', render); x.addEventListener('change', render); });
+    [busca, ftipo, fano, fclasse, fdest].forEach(function(x){ x.addEventListener('input', render); x.addEventListener('change', render); });
     render();
   }
 

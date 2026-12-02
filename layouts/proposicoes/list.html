@@ -54,6 +54,9 @@
         <label>Situação
           <select id="filtro-sit"><option value="">Todas</option></select>
         </label>
+        <label>Destinatário
+          <select id="filtro-dest"><option value="">Todos</option></select>
+        </label>
         <label>Autoria
           <select id="filtro-cat">
             <option value="">Todas</option>
@@ -86,7 +89,8 @@
            data-tema="{{ .tema_rotulo }}"
            data-objeto="{{ .objeto_rotulo }}"
            data-local="{{ .local_rotulo }}"
-           data-search="{{ .identificacao }} {{ .ementa_limpa }} {{ .tema_rotulo }} {{ .objeto_rotulo }} {{ .local_rotulo }} {{ delimit .autores_nomes " " }}">
+           data-destinatario="{{ delimit .destinatarios_nomes "|" }}"
+           data-search="{{ .identificacao }} {{ .ementa_limpa }} {{ .tema_rotulo }} {{ .objeto_rotulo }} {{ .local_rotulo }} {{ delimit .autores_nomes " " }} {{ .destinatario_rotulo }}">
         <div>
           <a class="plist-id" href="/proposicoes/{{ .slug }}/">{{ .identificacao }}</a>
           <span class="plist-sub">{{ .especie_rotulo }} · {{ .ano_label }}</span>
@@ -131,6 +135,7 @@
   var ftema = document.getElementById('filtro-tema');
   var fobjeto = document.getElementById('filtro-objeto');
   var flocal = document.getElementById('filtro-local');
+  var fdest = document.getElementById('filtro-dest');
   var status = document.getElementById('prop-status');
 
   function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
@@ -153,10 +158,11 @@
   fill(ftema, 'data-tema');
   fill(fobjeto, 'data-objeto');
   fill(flocal, 'data-local');
+  fill(fdest, 'data-destinatario', true);
 
-  var filtros = [
+  var   filtros = [
     ['tipo', ftipo], ['ano', fano], ['autor', fautor], ['sit', fsit],
-    ['cat', fcat], ['classe', fclasse], ['tema', ftema], ['objeto', fobjeto], ['local', flocal]
+    ['cat', fcat], ['classe', fclasse], ['tema', ftema], ['objeto', fobjeto], ['local', flocal], ['dest', fdest]
   ];
 
   function apply(){
@@ -176,6 +182,7 @@
       if(vals.tema && r.getAttribute('data-tema') !== vals.tema) ok = false;
       if(vals.objeto && r.getAttribute('data-objeto') !== vals.objeto) ok = false;
       if(vals.local && r.getAttribute('data-local') !== vals.local) ok = false;
+      if(vals.dest && (r.getAttribute('data-destinatario') || '').split('|').indexOf(vals.dest) === -1) ok = false;
       r.style.display = ok ? '' : 'none';
       if(ok) n++;
     });

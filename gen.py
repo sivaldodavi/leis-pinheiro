@@ -651,6 +651,10 @@ for p in props:
                 "nome": d["nome"],
                 "cargo": d.get("cargo_categoria") or d.get("cargo_original") or "",
             })
+    p["destinatarios_nomes"] = [d["nome"] for d in p["destinatarios"]]
+    p["destinatario_rotulo"] = " · ".join(
+        (d["nome"] + (" (" + d["cargo"] + ")" if d.get("cargo") else "") for d in p["destinatarios"])
+    )
     p["n_sessoes"] = len(p["sessoes"])
 
 # Enriquece autores com presença e votos
