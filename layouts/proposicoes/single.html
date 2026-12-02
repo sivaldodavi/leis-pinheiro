@@ -46,9 +46,27 @@
     <h3>Votação {{ .fase }}</h3>
     <p><strong>{{ .resultado }}</strong> · {{ .favor }} a favor · {{ .contra }} contra · {{ .abstencoes }} abstenções</p>
     {{ if .nominal }}
-    <div class="chips">
-      {{ range .nominal }}<span class="chip{{ if eq .voto "A Favor" }} active{{ end }}">{{ .nome }}: {{ .voto }}</span>{{ end }}
+    {{ $favor := where .nominal "voto" "A Favor" }}
+    {{ $contra := where .nominal "voto" "Contra" }}
+    {{ $abst := where .nominal "voto" "Abstenção" }}
+    {{ if $favor }}
+    <p class="voto-grupo voto-favor"><strong>A favor ({{ len $favor }})</strong></p>
+    <div class="chips voto-lista">
+      {{ range $favor }}<a class="chip voto-chip voto-chip-favor" href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
     </div>
+    {{ end }}
+    {{ if $contra }}
+    <p class="voto-grupo voto-contra"><strong>Contra ({{ len $contra }})</strong></p>
+    <div class="chips voto-lista">
+      {{ range $contra }}<a class="chip voto-chip voto-chip-contra" href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
+    </div>
+    {{ end }}
+    {{ if $abst }}
+    <p class="voto-grupo"><strong>Abstenção ({{ len $abst }})</strong></p>
+    <div class="chips voto-lista">
+      {{ range $abst }}<a class="chip voto-chip" href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
+    </div>
+    {{ end }}
     {{ end }}
   </div>
   {{ end }}
