@@ -8,6 +8,8 @@ numero: 1
 n_presentes: 17
 n_pauta: 6
 n_votacoes: 3
+presentes_slugs: "lucas-do-beiradao,fabricia-do-sindicato,rubemar-ribeiro,albininho,edinildo,guto,jaelson-araujo,herasmo-leite,elizeu-de-tantan,enesio-ferreira,joao-do-vale,abdias-de-jesus,diassis-serrao,eduardo-ralpmnet,rodrigo-brasil,keimilson-guterres,sapo-da-kiola"
+votacao_resultados: "Aprovado"
 resumo: "Sessão Extraordinária 1/2025, em 03/02/2025, com 17 presentes e 6 matérias na pauta."
 ---
 

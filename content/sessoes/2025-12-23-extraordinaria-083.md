@@ -8,6 +8,8 @@ numero: 83
 n_presentes: 15
 n_pauta: 0
 n_votacoes: 0
+presentes_slugs: "lucas-do-beiradao,fabricia-do-sindicato,rubemar-ribeiro,albininho,edinildo,guto,jaelson-araujo,herasmo-leite,enesio-ferreira,joao-do-vale,abdias-de-jesus,diassis-serrao,eduardo-ralpmnet,keimilson-guterres,sapo-da-kiola"
+votacao_resultados: ""
 resumo: "Sessão Extraordinária 83/2025, em 23/12/2025, com 15 presentes e 0 matérias na pauta."
 ---
 

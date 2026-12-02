@@ -1350,6 +1350,10 @@ for s in sessoes_data:
     lines.append('n_presentes: %d' % len(s["presentes"]))
     lines.append('n_pauta: %d' % len(s["pauta"]))
     lines.append('n_votacoes: %d' % len(s["votacoes"]))
+    slugs = [v.get("slug") for v in s["presentes"] if v.get("slug")]
+    lines.append('presentes_slugs: "%s"' % ",".join(slugs))
+    res = sorted(set(v.get("resultado") for v in s.get("votacoes", []) if v.get("resultado")))
+    lines.append('votacao_resultados: "%s"' % ",".join(res))
     lines.append('resumo: "%s"' % yaml_escape(resumo))
     lines.append("---")
     lines.append("")

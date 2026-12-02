@@ -24,11 +24,23 @@
       <label>Buscar
         <input id="sessao-busca" type="search" placeholder="data, número, matéria…">
       </label>
+      <label>Com votação nominal
+        <select id="sessao-vot"><option value="">Todas</option><option value="Sim">Sim</option><option value="Não">Não</option></select>
+      </label>
+      <label>Presença de vereador
+        <select id="sessao-ver"><option value="">Todos</option></select>
+      </label>
+      <label>De (data)
+        <input id="sessao-de" type="date">
+      </label>
+      <label>Até (data)
+        <input id="sessao-ate" type="date">
+      </label>
     </div>
     <p id="sessao-status" style="font-size:13px;color:#A4A194;margin:10px 0 0"></p>
   </div>
 
-  <div class="plist" style="--cols:150px minmax(0,1fr) 90px 90px 90px">
+      <div class="plist" style="--cols:150px minmax(0,1fr) 90px 90px 90px">
     <div class="plist-head">
       <span>Data</span><span>Sessão</span><span>Presentes</span><span>Pauta</span><span>Votações</span>
     </div>
@@ -36,6 +48,10 @@
     <div class="plist-row sessao-row"
          data-tipo="{{ .Params.tipo }}"
          data-ano="{{ substr .Params.data 0 4 }}"
+         data-data="{{ .Params.data }}"
+         data-presentes="{{ .Params.presentes_slugs }}"
+         data-votacao="{{ if gt .Params.n_votacoes 0 }}Sim{{ else }}Não{{ end }}"
+         data-resultados="{{ .Params.votacao_resultados }}"
          data-search="{{ .Title }} {{ .Params.resumo }} {{ .Params.data }}">
       <div style="font-variant-numeric:tabular-nums">
         <strong>{{ substr .Params.data 8 2 }}/{{ substr .Params.data 5 2 }}/{{ substr .Params.data 0 4 }}</strong>
@@ -58,30 +74,49 @@
   var ftipo = document.getElementById('sessao-tipo');
   var fano = document.getElementById('sessao-ano');
   var busca = document.getElementById('sessao-busca');
+  var fvot = document.getElementById('sessao-vot');
+  var fver = document.getElementById('sessao-ver');
+  var fde = document.getElementById('sessao-de');
+  var fate = document.getElementById('sessao-ate');
   var status = document.getElementById('sessao-status');
 
-  var tipos = {}, anos = {};
+  var tipos = {}, anos = {}, vers = {};
   rows.forEach(function(r){
     var t = r.getAttribute('data-tipo'), a = r.getAttribute('data-ano');
     if(t) tipos[t] = 1;
     if(a) anos[a] = 1;
+    (r.getAttribute('data-presentes')||'').split(',').forEach(function(v){ if(v) vers[v]=1; });
   });
   Object.keys(tipos).sort().forEach(function(t){ ftipo.insertAdjacentHTML('beforeend', '<option>'+t+'</option>'); });
   Object.keys(anos).sort().reverse().forEach(function(a){ fano.insertAdjacentHTML('beforeend', '<option>'+a+'</option>'); });
+  var versSlugs = Object.keys(vers).sort();
+  fetch('/dados/autores.json').then(function(r){ return r.json(); }).then(function(data){
+    var bySlug = {};
+    (data||[]).forEach(function(a){ if(a.slug) bySlug[a.slug]=a.nome; });
+    versSlugs.forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent = bySlug[v] || v; fver.appendChild(o); });
+  }).catch(function(){
+    versSlugs.forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; fver.appendChild(o); });
+  });
 
   function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
   function apply(){
-    var t = ftipo.value, a = fano.value, q = norm(busca.value.trim()), n = 0;
+    var t = ftipo.value, a = fano.value, q = norm(busca.value.trim());
+    var v = fvot.value, ver = fver.value, de = fde.value, ate = fate.value;
+    var n = 0;
     rows.forEach(function(r){
       var ok = (!t || r.getAttribute('data-tipo') === t) &&
                (!a || r.getAttribute('data-ano') === a) &&
-               (!q || norm(r.getAttribute('data-search')).indexOf(q) !== -1);
+               (!q || norm(r.getAttribute('data-search')).indexOf(q) !== -1) &&
+               (!v || r.getAttribute('data-votacao') === v) &&
+               (!ver || (r.getAttribute('data-presentes')||'').split(',').indexOf(ver) !== -1) &&
+               (!de || r.getAttribute('data-data') >= de) &&
+               (!ate || r.getAttribute('data-data') <= ate);
       r.style.display = ok ? '' : 'none';
       if(ok) n++;
     });
     status.textContent = n + ' sessão(ões) encontrada(s).';
   }
-  [ftipo, fano, busca].forEach(function(el){ el.addEventListener('input', apply); el.addEventListener('change', apply); });
+  [ftipo, fano, busca, fvot, fver, fde, fate].forEach(function(el){ el.addEventListener('input', apply); el.addEventListener('change', apply); });
   apply();
 })();
 </script>

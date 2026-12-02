@@ -8,6 +8,8 @@ numero: 62
 n_presentes: 17
 n_pauta: 0
 n_votacoes: 0
+presentes_slugs: "lucas-do-beiradao,fabricia-do-sindicato,rubemar-ribeiro,albininho,edinildo,jaelson-araujo,herasmo-leite,elizeu-de-tantan,enesio-ferreira,joao-do-vale,abdias-de-jesus,diassis-serrao,eduardo-ralpmnet,rodrigo-brasil,keimilson-guterres,sapo-da-kiola,oziel-menezes"
+votacao_resultados: ""
 resumo: "Sessão Extraordinária 62/2026, em 01/10/2026, com 17 presentes e 0 matérias na pauta."
 ---
 

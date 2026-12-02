@@ -8,6 +8,8 @@ numero: 38
 n_presentes: 14
 n_pauta: 1
 n_votacoes: 1
+presentes_slugs: "lucas-do-beiradao,fabricia-do-sindicato,ze-filho,rubemar-ribeiro,albininho,edinildo,riba-do-bom-viver,selma-da-colonia,professor-sandro-lima,felipe-de-chicao,guto,jaelson-araujo,paulinho-enfermeiro,alessandro-montenegro"
+votacao_resultados: "Aprovado"
 resumo: "Sessão Extraordinária 38/2024, em 16/07/2024, com 14 presentes e 1 matérias na pauta."
 ---
 

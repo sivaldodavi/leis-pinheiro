@@ -8,6 +8,8 @@ numero: 61
 n_presentes: 0
 n_pauta: 0
 n_votacoes: 0
+presentes_slugs: ""
+votacao_resultados: ""
 resumo: "Sessão Extraordinária 61/2024, em 27/12/2024, com 0 presentes e 0 matérias na pauta."
 ---
 

@@ -8,6 +8,8 @@ numero: 1
 n_presentes: 13
 n_pauta: 0
 n_votacoes: 0
+presentes_slugs: "rubemar-ribeiro,albininho,edinildo,guto,jaelson-araujo,herasmo-leite,enesio-ferreira,joao-do-vale,abdias-de-jesus,diassis-serrao,eduardo-ralpmnet,keimilson-guterres,sapo-da-kiola"
+votacao_resultados: ""
 resumo: "Sessão Extraordinária 1/2026, em 24/04/2026, com 13 presentes e 0 matérias na pauta."
 ---
 

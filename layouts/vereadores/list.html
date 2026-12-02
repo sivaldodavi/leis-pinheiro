@@ -24,10 +24,24 @@
     </div>
   </div>
 
+  <div class="toolbar" style="margin-top:14px">
+    <div class="filter-grid">
+      <label>Partido
+        <select id="ver-partido"><option value="">Todos</option></select>
+      </label>
+      <label>Situação TSE
+        <select id="ver-sit"><option value="">Todas</option></select>
+      </label>
+      <label>Buscar
+        <input id="ver-busca" type="search" placeholder="nome, partido…">
+      </label>
+    </div>
+  </div>
+
   <div class="photo-grid" id="lista-vereadores">
     {{ range sort .Pages "Params.votos" "desc" }}
     {{ $page := . }}
-    <article class="person-card pessoa" data-atual="{{ .Params.atual }}" data-anterior="{{ .Params.anterior }}">
+    <article class="person-card pessoa" data-atual="{{ .Params.atual }}" data-anterior="{{ .Params.anterior }}" data-partido="{{ .Params.partido }}" data-situacao="{{ .Params.situacao_tse }}">
       {{ if .Params.foto }}
       <img class="person-photo" src="{{ .Params.foto }}" alt="Foto de {{ .Title }}" loading="lazy" width="260" height="363">
       {{ else }}
@@ -59,19 +73,33 @@
   var cards = Array.prototype.slice.call(document.querySelectorAll('.pessoa'));
   var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-filtro]'));
   var vazio = document.getElementById('vazio-vereadores');
-  function apply(filtro){
+  var fpartido = document.getElementById('ver-partido');
+  var fsit = document.getElementById('ver-sit');
+  var busca = document.getElementById('ver-busca');
+  var filtroLeg = 'todos';
+
+  function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+  var partidos = {}, sits = {};
+  cards.forEach(function(c){ var p=c.getAttribute('data-partido'); if(p) partidos[p]=1; var s=c.getAttribute('data-situacao'); if(s) sits[s]=1; });
+  Object.keys(partidos).sort().forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; fpartido.appendChild(o); });
+  Object.keys(sits).sort().forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; fsit.appendChild(o); });
+
+  function apply(){
+    var p = fpartido.value, s = fsit.value, q = norm((busca.value||'').trim());
     var n = 0;
     cards.forEach(function(c){
       var atual = c.getAttribute('data-atual') === 'true';
       var anterior = c.getAttribute('data-anterior') === 'true';
-      var ok = filtro === 'todos' || (filtro === 'atual' && atual) || (filtro === 'anterior' && anterior) || (filtro === 'ambos' && atual && anterior);
+      var okLeg = filtroLeg === 'todos' || (filtroLeg === 'atual' && atual) || (filtroLeg === 'anterior' && anterior) || (filtroLeg === 'ambos' && atual && anterior);
+      var ok = okLeg && (!p || c.getAttribute('data-partido') === p) && (!s || c.getAttribute('data-situacao') === s) && (!q || norm(c.textContent).indexOf(q) !== -1);
       c.style.display = ok ? '' : 'none';
       if(ok) n++;
     });
     if(vazio) vazio.style.display = n ? 'none' : 'block';
-    buttons.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-filtro') === filtro); });
   }
-  buttons.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-filtro')); }); });
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ filtroLeg = b.getAttribute('data-filtro'); apply(); buttons.forEach(function(x){ x.classList.toggle('active', x===b); }); }); });
+  [fpartido, fsit, busca].forEach(function(el){ el.addEventListener('input', apply); el.addEventListener('change', apply); });
+  apply();
 })();
 </script>
 {{ end }}

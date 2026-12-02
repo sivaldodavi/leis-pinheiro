@@ -36,6 +36,14 @@
         <label>Local
           <select id="filtro-local"><option value="">Todos</option></select>
         </label>
+        <label>Tipo de local
+          <select id="filtro-local-tipo"><option value="">Todos</option>
+            <option value="bairro">Bairro</option>
+            <option value="povoado">Povoado</option>
+            <option value="escola">Escola</option>
+            <option value="via">Via</option>
+          </select>
+        </label>
       </div>
     </div>
 
@@ -53,6 +61,18 @@
         </label>
         <label>Situação
           <select id="filtro-sit"><option value="">Todas</option></select>
+        </label>
+        <label>Votação
+          <select id="filtro-vot"><option value="">Todas</option></select>
+        </label>
+        <label>Tem texto integral
+          <select id="filtro-texto"><option value="">Todos</option>
+            <option value="Sim">Sim</option>
+            <option value="Não">Não</option>
+          </select>
+        </label>
+        <label>Sessão
+          <select id="filtro-sessao"><option value="">Todas</option></select>
         </label>
         <label>Destinatário
           <select id="filtro-dest"><option value="">Todos</option></select>
@@ -89,6 +109,10 @@
            data-tema="{{ .tema_rotulo }}"
            data-objeto="{{ .objeto_rotulo }}"
            data-local="{{ .local_rotulo }}"
+           data-local-tipo="{{ .local_tipo }}"
+           data-votacao="{{ with .votacao }}{{ .resultado }}{{ else }}Sem votação{{ end }}"
+           data-tem-texto="{{ if .tem_texto }}Sim{{ else }}Não{{ end }}"
+           data-sessao="{{ range .sessoes }}{{ .tipo }} {{ .numero }}/{{ substr .data 0 4 }}|{{ end }}"
            data-destinatario="{{ delimit .destinatarios_nomes "|" }}"
            data-search="{{ .identificacao }} {{ .ementa_limpa }} {{ .tema_rotulo }} {{ .objeto_rotulo }} {{ .local_rotulo }} {{ delimit .autores_nomes " " }} {{ .destinatario_rotulo }}">
         <div>
@@ -135,6 +159,10 @@
   var ftema = document.getElementById('filtro-tema');
   var fobjeto = document.getElementById('filtro-objeto');
   var flocal = document.getElementById('filtro-local');
+  var flocaltipo = document.getElementById('filtro-local-tipo');
+  var fvot = document.getElementById('filtro-vot');
+  var ftexto = document.getElementById('filtro-texto');
+  var fsessao = document.getElementById('filtro-sessao');
   var fdest = document.getElementById('filtro-dest');
   var status = document.getElementById('prop-status');
 
@@ -158,11 +186,15 @@
   fill(ftema, 'data-tema');
   fill(fobjeto, 'data-objeto');
   fill(flocal, 'data-local');
+  fill(flocaltipo, 'data-local-tipo');
+  fill(fvot, 'data-votacao');
+  fill(fsessao, 'data-sessao', true);
   fill(fdest, 'data-destinatario', true);
 
   var   filtros = [
     ['tipo', ftipo], ['ano', fano], ['autor', fautor], ['sit', fsit],
-    ['cat', fcat], ['classe', fclasse], ['tema', ftema], ['objeto', fobjeto], ['local', flocal], ['dest', fdest]
+    ['cat', fcat], ['classe', fclasse], ['tema', ftema], ['objeto', fobjeto], ['local', flocal], ['localtipo', flocaltipo],
+    ['vot', fvot], ['texto', ftexto], ['sessao', fsessao], ['dest', fdest]
   ];
 
   function apply(){
@@ -182,6 +214,10 @@
       if(vals.tema && r.getAttribute('data-tema') !== vals.tema) ok = false;
       if(vals.objeto && r.getAttribute('data-objeto') !== vals.objeto) ok = false;
       if(vals.local && r.getAttribute('data-local') !== vals.local) ok = false;
+      if(vals.localtipo && r.getAttribute('data-local-tipo') !== vals.localtipo) ok = false;
+      if(vals.vot && r.getAttribute('data-votacao') !== vals.vot) ok = false;
+      if(vals.texto && r.getAttribute('data-tem-texto') !== vals.texto) ok = false;
+      if(vals.sessao && (r.getAttribute('data-sessao') || '').split('|').indexOf(vals.sessao) === -1) ok = false;
       if(vals.dest && (r.getAttribute('data-destinatario') || '').split('|').indexOf(vals.dest) === -1) ok = false;
       r.style.display = ok ? '' : 'none';
       if(ok) n++;
