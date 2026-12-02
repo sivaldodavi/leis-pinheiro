@@ -78,10 +78,10 @@ As tabelas principais do banco são:
 | `votacao` | Votações realizadas nas sessões |
 | `voto` | Voto nominal de cada vereador em cada votação |
 | `vereador`, `vereador_autor` | Perfis de vereadores e vínculo com autores |
-| `observacao` | Decisões, exceções, pendências e limitações da base |
-| `fontes`, `arquivo_origem` | Rastreabilidade dos arquivos e origens |
+| `arquivo_origem` | Rastreabilidade dos arquivos de origem (FK em `sessao`) |
+| `fontes` | Rastreabilidade dos arquivos e origens |
 
-O banco mantém índices de busca textual (`busca_dispositivos*`) e tabelas de normalização de nomes e partidos.
+O banco mantém apenas metadados, relações e classificações. Auditoria, logs de normalização e exceções foram migrados para `docs/audit/*.json` (ver `docs/audit/`). A busca textual usa a API D1 sobre `dispositivo_partes`.
 
 ## Geração de URLs
 
@@ -125,7 +125,7 @@ checkout do build.
 - **PDF fora do Git**: o repositório guarda apenas dados e código; o acervo documental fica no R2.
 - **Sem LFS**: não há dependência de Git LFS no build.
 - **Sem backend**: todos os filtros e páginas de votações são resolvidos no navegador a partir dos JSONs estáticos.
-- **Rastreabilidade**: decisões da migração ficam em `observacao`, em vez de comentários soltos no código.
+- **Rastreabilidade**: decisões da migração e pendências ficam em `docs/audit/*.json` (exportados de `observacao`, `excecao`, `normalizacao_log`), em vez de comentários soltos no código.
 
 ## Limites operacionais
 

@@ -62,7 +62,7 @@ O processo de unificação adotou estas regras:
 
 1. Matérias com identificação compatível foram ligadas a proposições existentes.
 2. Matérias sem correspondência e com ano válido viraram novas proposições com `origem_registro = 'relatorio'`.
-3. Matérias com ano inválido ficaram fora de `proposicoes` e foram registradas em `observacao` como exceção.
+3. Matérias com ano inválido ficaram fora de `proposicoes` e foram registradas em `docs/audit/observacao.json` como exceção.
 4. Autores sem perfil correspondente receberam um novo registro em `autores`.
 
 Resultado do snapshot:
@@ -93,7 +93,7 @@ Os PDFs originais da Lei nº 2.981/2025 (PPA) e da Lei nº 2.467/2008 (Plano Dir
 
 ## Observações e qualidade
 
-A tabela `observacao` registra decisões e pendências com `categoria`, `descricao` e `status`. Exemplos de categorias:
+Decisões e pendências da migração (antiga tabela `observacao`) estão em `docs/audit/observacao.json`. Exemplos de categorias:
 
 - **Correção do relatório** — ajustes feitos durante a migração;
 - **Exceção** — matérias que não entraram na base principal;
