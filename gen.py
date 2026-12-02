@@ -1,4 +1,5 @@
 import sqlite3, json, os, re, shutil, unicodedata, html
+from html.parser import HTMLParser
 from collections import Counter, defaultdict
 
 BASE = os.environ.get("LEIS_BASE", "/opt/servidor/src/sites/leis")
@@ -344,12 +345,7 @@ for r in q("SELECT proposicao_id, autor_id FROM proposicao_autor"):
     if a:
         autores_por_prop.setdefault(r["proposicao_id"], []).append(a)
 
-# Texto das proposições
-justificativas = {
-    r["proposicao_id"]: md_text(r["justificativa"])
-    for r in q("SELECT proposicao_id, justificativa FROM justificativas ORDER BY proposicao_id, rowid")
-}
-
+# Texto das proposições: armazenado em textos/proposicoes/*.html (ver scripts/exportar_textos_html.py).
 # Proposições
 props_rows = q("SELECT * FROM proposicoes ORDER BY ano DESC, id DESC")
 props = []
@@ -401,10 +397,9 @@ for r in props_rows:
     p["local_nome"] = clean_ws(ln)
     p["local_rotulo"] = (p["local_tipo_rotulo"] + " " + p["local_nome"]).strip() if loc else ""
     p["slug"] = re.sub(r"[^a-z0-9]+", "-", (p["identificacao"] or "").lower()).strip("-") or ("prop-%s" % p["id"])
-    p["texto_integral"] = justificativas.get(p["id"], "")
     p["pdf_arquivo"] = p.get("arquivo_pdf") or ""
     p["pdf_url"] = "%s/%s" % (PDF_BASE, p["pdf_arquivo"]) if p["pdf_arquivo"] else ""
-    p["tem_texto"] = len(p["texto_integral"]) > 100
+    p["tem_texto"] = False  # redefinido ao ler textos/proposicoes/<slug>.html
     p["qualidade"] = {"pontuacao": None, "nivel": "", "problemas": []}
     props.append(p)
     for a in autores_prop:
@@ -859,6 +854,68 @@ def paragrafos(texto):
     return [html.escape(x) for x in saida if x.strip()]
 
 
+TEXTOS_DIR = os.path.join(BASE, "textos")
+
+
+def texto_legal(secao, slug):
+    caminho = os.path.join(TEXTOS_DIR, secao, slug + ".html")
+    with open(caminho, encoding="utf-8") as f:
+        return f.read().strip()
+
+
+def texto_disponivel(fragmento):
+    return 'data-tem-texto="true"' in fragmento
+
+
+class LeitorPartes(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.itens = []
+        self.atual = None
+        self.ident = False
+        self.buf = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "p" and a.get("data-busca") == "true":
+            self.atual = {
+                "dispositivo_id": int(a.get("data-dispositivo-id") or 0),
+                "rotulo": a.get("data-rotulo") or "",
+                "tipo_parte": a.get("data-tipo-parte") or "caput",
+                "identificador": a.get("data-identificador") or "",
+            }
+            self.buf = []
+            self.ident = False
+        elif self.atual is not None and tag == "span" and "texto-identificador" in (a.get("class") or ""):
+            self.ident = True
+
+    def handle_endtag(self, tag):
+        if self.atual is None:
+            return
+        if tag == "span":
+            self.ident = False
+        elif tag == "p":
+            texto = clean_ws("".join(self.buf))
+            if self.atual["identificador"] and texto.startswith("."):
+                texto = texto.lstrip(".").strip()
+            item = dict(self.atual)
+            item["texto"] = texto
+            self.itens.append(item)
+            self.atual = None
+
+    def handle_data(self, data):
+        if self.atual is None:
+            return
+        if not self.ident:
+            self.buf.append(data)
+
+
+def partes_busca(fragmento):
+    leitor = LeitorPartes()
+    leitor.feed(fragmento)
+    return leitor.itens
+
+
 # Páginas individuais das proposições
 props_dir = os.path.join(BASE, "content", "proposicoes")
 os.makedirs(props_dir, exist_ok=True)
@@ -878,6 +935,8 @@ for p in props:
 for p in props:
     dp_prop = q("SELECT * FROM dispositivos WHERE proposicao_id=? ORDER BY ordem, id", p["id"])
     p["n_dispositivos"] = len(dp_prop)
+    fragmento = texto_legal("proposicoes", p["slug"])
+    p["tem_texto"] = texto_disponivel(fragmento)
     lines = ["---"]
     lines.append('title: "%s"' % yaml_escape(p["identificacao"]))
     lines.append('proposicao_id: %d' % p["id"])
@@ -916,34 +975,7 @@ for p in props:
             lines.append('  - {nome: "%s", slug: "%s"}' % (yaml_escape(a["nome"]), a["slug"]))
     lines.append("---")
     lines.append("")
-    paras = paragrafos(p["texto_integral"])
-    if paras:
-        lines.append('<div class="texto-integral">')
-        for par in paras:
-            lines.append("<p>%s</p>" % par)
-        lines.append("</div>")
-
-    if dp_prop:
-        lines.append("")
-        lines.append("## Dispositivos")
-        lines.append("")
-        for d in dp_prop:
-            rotulo = md_text(d["rotulo"])
-            titulo = md_text(d["titulo"])
-            capitulo = md_text(d["capitulo"])
-            heading = rotulo or titulo or capitulo or ("Dispositivo %d" % d["ordem"])
-            lines.append("### " + heading)
-            lines.append("")
-            partes = q("SELECT * FROM dispositivo_partes WHERE dispositivo_id=? ORDER BY ordem, id", d["id"])
-            if partes:
-                for pt in partes:
-                    ident = md_text(pt["identificador"])
-                    ptexto = md_text(pt["texto"])
-                    lines.append(("**%s.** %s" % (ident, ptexto)) if ident else ptexto)
-                    lines.append("")
-            elif md_text(d["texto"]):
-                lines.append(md_text(d["texto"]))
-                lines.append("")
+    lines.append(fragmento)
 
     with open(os.path.join(props_dir, p["slug"] + ".md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
@@ -1121,22 +1153,9 @@ for n in normas_rows:
             lines.append("- " + " · ".join(partes))
         lines.append("")
 
-    lines.append("## Dispositivos")
+    fragmento = texto_legal("normas", s)
+    lines.append(fragmento)
     lines.append("")
-    if not dsps:
-        if fonte_ocr_pendente(fonte):
-            lines.append(
-                "_Transcrição integral não disponível nesta etapa. Consulte o documento original._"
-            )
-            lines.append("")
-        elif n["texto_integral"] and md_text(n["texto_integral"]):
-            lines.append("### Texto integral")
-            lines.append("")
-            lines.append(md_text(n["texto_integral"]))
-            lines.append("")
-        else:
-            lines.append("_Texto ainda não extraído. A norma está cadastrada apenas com os metadados._")
-            lines.append("")
 
     for d in dsps:
         did = d["id"]
@@ -1145,53 +1164,9 @@ for n in normas_rows:
         tit = md_text(d["titulo"])
         texto = md_text(d["texto"])
         status = md_text(d["status"])
-
         heading = rotulo if rotulo else (tit if tit else cap)
         if not heading:
             heading = "Art. %d" % d["ordem"]
-        lines.append('<a id="disp-%d"></a>' % did)
-        lines.append("### " + heading)
-        lines.append("")
-        if status:
-            lines.append("*Status: %s*" % status)
-            lines.append("")
-        parts = q("SELECT * FROM dispositivo_partes WHERE dispositivo_id=? ORDER BY ordem, id", did)
-        if parts:
-            for p in parts:
-                ident = md_text(p["identificador"])
-                ptexto = md_text(p["texto"])
-                if ident:
-                    lines.append("**%s.** %s" % (ident, ptexto))
-                else:
-                    lines.append(ptexto)
-                lines.append("")
-                busca_list.append({
-                    "norma_id": nid,
-                    "norma_slug": s,
-                    "norma_numero": n["numero"],
-                    "dispositivo_id": did,
-                    "rotulo": rotulo,
-                    "anchor": "disp-%d" % did,
-                    "tipo_parte": p["tipo"],
-                    "identificador": ident,
-                    "texto": ptexto,
-                })
-        elif texto:
-            lines.append(texto)
-            lines.append("")
-            busca_list.append({
-                "norma_id": nid,
-                "norma_slug": s,
-                "norma_numero": n["numero"],
-                "dispositivo_id": did,
-                "rotulo": rotulo,
-                "anchor": "disp-%d" % did,
-                "tipo_parte": "caput",
-                "identificador": "",
-                "texto": texto,
-            })
-        lines.append("")
-
         dispositivos_list.append({
             "id": did,
             "norma_id": nid,
@@ -1202,6 +1177,21 @@ for n in normas_rows:
             "anchor": "disp-%d" % did,
             "status": status,
         })
+
+    busca_list.extend([
+        {
+            "norma_id": nid,
+            "norma_slug": s,
+            "norma_numero": n["numero"],
+            "dispositivo_id": item["dispositivo_id"],
+            "rotulo": item["rotulo"],
+            "anchor": "disp-%d" % item["dispositivo_id"],
+            "tipo_parte": item["tipo_parte"],
+            "identificador": item["identificador"],
+            "texto": item["texto"],
+        }
+        for item in partes_busca(fragmento)
+    ])
 
     out_path = os.path.join(content_dir, s + ".md")
     with open(out_path, "w", encoding="utf-8") as f:

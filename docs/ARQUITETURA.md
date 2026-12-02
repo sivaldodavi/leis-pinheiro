@@ -104,6 +104,15 @@ Os 300 relatórios de sessões ficam em outra base:
 https://pub-3eda2201bb394590866d3cf4542e982c.r2.dev/relatorios/relatorio_N.pdf
 ```
 
+## Texto integral das leis e proposições
+
+Desde a migração de dezembro de 2026, o texto integral não fica mais no SQLite. Ele é exportado em arquivos HTML separados em `textos/normas/<slug>.html` e `textos/proposicoes/<slug>.html` pelos scripts `scripts/exportar_textos_html.py` (exportação a partir do banco) e `scripts/limpar_textos_db.py` (limpeza do banco, com backup em `db/*.pre-texto`).
+
+- O `gen.py` lê esses HTMLs e os inclui nas páginas do site e no índice `/dados/busca.json`.
+- O SQLite mantém metadados, relações, situação, referências e as classificações (tema, objeto, local, classe) usadas pela página e pelas estatísticas.
+- A busca continua funcionando pelo `/dados/busca.json`, sem texto integral nos JSONs publicados além do índice de trechos.
+- Transcrições pendentes de revisão (ex.: Plano Diretor) ficam em `textos/revisao/` e não entram no site.
+
 ## Build e publicação
 
 O repositório está conectado ao projeto `leis-pinheiro` do Cloudflare Pages, que publica
