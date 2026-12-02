@@ -1,9 +1,9 @@
 {{ define "main" }}
 <div class="content content-documento">
+  <p style="margin:0 0 16px;font-size:14px"><a href="/normas/" style="color:#555">← Todas as leis</a></p>
   {{ .Content }}
   {{ with .Params.pdf_url }}
-  <p style="margin-top:24px;font-size:14px"><a href="{{ . }}" target="_blank" rel="noopener">Documento original (PDF) ↗</a></p>
+  <p style="margin-top:24px;font-size:14px"><a href="{{ . }}" target="_blank" rel="noopener" style="color:#555">Documento original (PDF) ↗</a></p>
   {{ end }}
-  <p style="margin-top:32px"><a href="/normas/">← Todas as leis</a></p>
 </div>
 {{ end }}
