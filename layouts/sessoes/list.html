@@ -27,6 +27,9 @@
       <label>Com votação nominal
         <select id="sessao-vot"><option value="">Todas</option><option value="Sim">Sim</option><option value="Não">Não</option></select>
       </label>
+      <label>Resultado da votação
+        <select id="sessao-res"><option value="">Todos</option></select>
+      </label>
       <label>Presença de vereador
         <select id="sessao-ver"><option value="">Todos</option></select>
       </label>
@@ -75,6 +78,7 @@
   var fano = document.getElementById('sessao-ano');
   var busca = document.getElementById('sessao-busca');
   var fvot = document.getElementById('sessao-vot');
+  var fres = document.getElementById('sessao-res');
   var fver = document.getElementById('sessao-ver');
   var fde = document.getElementById('sessao-de');
   var fate = document.getElementById('sessao-ate');
@@ -89,6 +93,10 @@
   });
   Object.keys(tipos).sort().forEach(function(t){ ftipo.insertAdjacentHTML('beforeend', '<option>'+t+'</option>'); });
   Object.keys(anos).sort().reverse().forEach(function(a){ fano.insertAdjacentHTML('beforeend', '<option>'+a+'</option>'); });
+  // populate resultado select from data-resultados
+  var resSet = {};
+  rows.forEach(function(r){ (r.getAttribute('data-resultados')||'').split(',').forEach(function(v){ if(v) resSet[v]=1; }); });
+  Object.keys(resSet).sort().forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; fres.appendChild(o); });
   var versSlugs = Object.keys(vers).sort();
   fetch('/dados/autores.json').then(function(r){ return r.json(); }).then(function(data){
     var bySlug = {};
@@ -101,7 +109,7 @@
   function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
   function apply(){
     var t = ftipo.value, a = fano.value, q = norm(busca.value.trim());
-    var v = fvot.value, ver = fver.value, de = fde.value, ate = fate.value;
+    var v = fvot.value, ver = fver.value, de = fde.value, ate = fate.value, res = fres.value;
     var n = 0;
     rows.forEach(function(r){
       var ok = (!t || r.getAttribute('data-tipo') === t) &&
@@ -109,6 +117,7 @@
                (!q || norm(r.getAttribute('data-search')).indexOf(q) !== -1) &&
                (!v || r.getAttribute('data-votacao') === v) &&
                (!ver || (r.getAttribute('data-presentes')||'').split(',').indexOf(ver) !== -1) &&
+               (!res || (r.getAttribute('data-resultados')||'').split(',').indexOf(res) !== -1) &&
                (!de || r.getAttribute('data-data') >= de) &&
                (!ate || r.getAttribute('data-data') <= ate);
       r.style.display = ok ? '' : 'none';
@@ -116,7 +125,7 @@
     });
     status.textContent = n + ' sessão(ões) encontrada(s).';
   }
-  [ftipo, fano, busca, fvot, fver, fde, fate].forEach(function(el){ el.addEventListener('input', apply); el.addEventListener('change', apply); });
+  [ftipo, fano, busca, fvot, fres, fver, fde, fate].forEach(function(el){ el.addEventListener('input', apply); el.addEventListener('change', apply); });
   apply();
 })();
 </script>
