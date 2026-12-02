@@ -1,9 +1,35 @@
 {{ define "main" }}
+<a class="doc-back" href="/normas/">← Leis</a>
 <div class="content content-documento">
-  <p style="margin:0 0 16px;font-size:14px"><a href="/normas/" style="color:#555">← Todas as leis</a></p>
-  {{ .Content }}
-  {{ with .Params.pdf_url }}
-  <p style="margin-top:24px;font-size:14px"><a href="{{ . }}" target="_blank" rel="noopener" style="color:#555">Documento original (PDF) ↗</a></p>
-  {{ end }}
+  <aside class="doc-sidebar">
+    <h4>Sumário</h4>
+    <ul id="doc-toc"></ul>
+  </aside>
+  <main class="doc-paper">
+    {{ .Content }}
+    {{ with .Params.pdf_url }}
+    <p style="margin-top:24px;font-size:13px;color:#A4A194"><a href="{{ . }}" target="_blank" rel="noopener" style="color:#505650;font-weight:700">Documento original (PDF) ↗</a></p>
+    {{ end }}
+  </main>
 </div>
+<script>
+(function(){
+  var toc=document.getElementById('doc-toc');
+  if(!toc) return;
+  var sumario=document.querySelector('.texto-legal .sumario-legislativo ol');
+  if(sumario){
+    sumario.querySelectorAll('li a').forEach(function(a){
+      var li=document.createElement('li');
+      var link=document.createElement('a');
+      link.href=a.getAttribute('href');
+      link.textContent=a.textContent.trim();
+      li.appendChild(link);
+      toc.appendChild(li);
+    });
+  }
+  if(!toc.children.length){
+    toc.innerHTML='<li class="toc-empty">Sem sumário</li>';
+  }
+})();
+</script>
 {{ end }}

@@ -1,119 +1,141 @@
 {{ define "main" }}
-<div class="content">
-  <p class="eyebrow">{{ .Params.tipo_label }}{{ with .Params.ano }} · {{ . }}{{ end }}</p>
-  <h1>{{ .Title }}</h1>
-  <p style="font-size:14px;color:#A4A194">
-    Situação: <strong>{{ with .Params.situacao_label }}{{ . }}{{ else }}Não informada{{ end }}</strong>
-    {{ with .Params.data }} · Data: <strong>{{ . }}</strong>{{ end }}
-    · <a href="/proposicoes/" style="font-weight:700;color:#A4A194">← Todas as proposições</a>
-  </p>
-
-  <div class="chips" style="margin:16px 0 24px">
-    <span class="chip active">{{ .Params.classe_rotulo }}</span>
-    {{ with .Params.tema }}<span class="chip active" title="{{ $.Params.tema_evidencia }}">Tema: {{ $.Params.tema_rotulo }}</span>{{ end }}
-    {{ with .Params.objeto_rotulo }}<span class="chip">Objeto: {{ . }}</span>{{ end }}
-    {{ with .Params.local_rotulo }}<span class="chip">Local: {{ . }}</span>{{ end }}
-  </div>
-
-  <p style="font-size:17px;line-height:1.6"><strong>Ementa:</strong> {{ .Params.ementa }}</p>
-
-  {{ with .Params.autores }}
-  <p style="font-size:15px;color:#A4A194"><strong>Autoria:</strong>
-    {{ range $i, $a := . }}{{ if $i }}, {{ end }}<a href="/vereadores/{{ $a.slug }}/" style="color:#A4A194;font-weight:600">{{ $a.nome }}</a>{{ end }}
-  </p>
-  {{ end }}
-
-  {{ with .Params.pdf_url }}
-  <p style="margin:20px 0">
-    <a href="{{ . }}" target="_blank" rel="noopener"
-       style="display:inline-block;padding:12px 18px;background:#A4A194;color:#1C1C1A;border:2px solid #EAE6DF;font-weight:700;text-decoration:none">
-      Abrir o PDF original ↗
-    </a>
-    <span style="font-size:13px;color:#A4A194;margin-left:10px">{{ $.Params.pdf_arquivo }}</span>
-  </p>
-  {{ end }}
-
-  {{ $matches := where .Site.Data.proposicoes "id" .Params.proposicao_id }}
-  {{ $pd := false }}{{ if $matches }}{{ $pd = index $matches 0 }}{{ end }}
-  {{ with $pd }}
-  {{ if or .sessoes .votacao .destinatarios }}
-  <div class="section-line">
-    <h2>Tramitação e votação</h2>
-    <p>Dados ligados a esta proposição a partir dos relatórios de sessão da Câmara.</p>
-  </div>
-  {{ with .votacao }}
-  <div class="panel">
-    <h3>Votação {{ .fase }}</h3>
-    <p><strong>{{ .resultado }}</strong> · {{ .favor }} a favor · {{ .contra }} contra · {{ .abstencoes }} abstenções</p>
-    {{ if .nominal }}
-    {{ $favor := where .nominal "voto" "A Favor" }}
-    {{ $contra := where .nominal "voto" "Contra" }}
-    {{ $abst := where .nominal "voto" "Abstenção" }}
-    {{ if $favor }}
-    <p class="voto-grupo voto-favor"><strong>A favor ({{ len $favor }})</strong></p>
-    <div class="chips voto-lista">
-      {{ range $favor }}<a class="chip voto-chip voto-chip-favor" href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
-    </div>
-    {{ end }}
-    {{ if $contra }}
-    <p class="voto-grupo voto-contra"><strong>Contra ({{ len $contra }})</strong></p>
-    <div class="chips voto-lista">
-      {{ range $contra }}<a class="chip voto-chip voto-chip-contra" href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
-    </div>
-    {{ end }}
-    {{ if $abst }}
-    <p class="voto-grupo"><strong>Abstenção ({{ len $abst }})</strong></p>
-    <div class="chips voto-lista">
-      {{ range $abst }}<a class="chip voto-chip" href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
-    </div>
-    {{ end }}
-    {{ end }}
-  </div>
-  {{ end }}
-  {{ if .sessoes }}
-  <div class="panel">
-    <h3>Sessões em que foi pautada</h3>
+<a class="doc-back" href="/proposicoes/">← Proposições</a>
+<div class="content content-documento">
+  <aside class="doc-sidebar">
+    <h4>Resumo</h4>
     <ul>
-      {{ range .sessoes }}
-      <li><a href="/sessoes/{{ .slug }}/">Sessão {{ .tipo }} {{ .numero }}/{{ substr .data 0 4 }}</a> — {{ .secao }} · {{ substr .data 8 2 }}/{{ substr .data 5 2 }}/{{ substr .data 0 4 }}</li>
+      {{ $matches := where .Site.Data.proposicoes "id" .Params.proposicao_id }}
+      {{ $pd := false }}{{ if $matches }}{{ $pd = index $matches 0 }}{{ end }}
+      {{ with $pd }}
+      {{ with .votacao }}
+      <li><strong>{{ .favor }}</strong> a favor</li>
+      <li><strong>{{ .contra }}</strong> contra</li>
+      <li><strong>{{ .abstencoes }}</strong> abstenções</li>
+      {{ end }}
       {{ end }}
     </ul>
-  </div>
-  {{ end }}
-  {{ if .destinatarios }}
-  <div class="panel">
-    <h3>Destinatários</h3>
-    <div class="chips">
-      {{ range .destinatarios }}<span class="chip">{{ .nome }}{{ with .cargo }} · {{ . }}{{ end }}</span>{{ end }}
-    </div>
-  </div>
-  {{ end }}
-  {{ end }}
-  {{ end }}
-
-  <hr>
-
-  {{ if .Content }}
-    <h2>Texto integral</h2>
-    {{ .Content }}
-  {{ else }}
-    <h2>Texto integral</h2>
-    <p style="color:#A4A194">
-      O texto desta proposição ainda não está disponível no acervo digital.
-      {{ with .Params.pdf_url }}O documento original está <a href="{{ . }}" target="_blank" rel="noopener" style="color:#A4A194;font-weight:600">neste PDF</a>.{{ else }}Não há PDF localizado para ela.{{ end }}
-    </p>
-  {{ end }}
-
-  <details style="margin-top:32px;font-size:14px;color:#A4A194">
-    <summary style="cursor:pointer;font-weight:700">Como esta página foi classificada</summary>
-    <ul style="margin-top:10px">
-      <li><strong>Classe do ato:</strong> {{ .Params.classe_rotulo }}{{ with .Params.classe_evidencia }} — {{ . }}{{ end }}</li>
-      {{ with .Params.tema }}<li><strong>Tema:</strong> {{ $.Params.tema_rotulo }}</li>{{ end }}
-      {{ with .Params.objeto_rotulo }}<li><strong>Objeto:</strong> {{ . }}</li>{{ end }}
-      {{ with .Params.local_rotulo }}<li><strong>Local:</strong> {{ . }} ({{ $.Params.local_tipo_rotulo }})</li>{{ end }}
-      {{ if gt .Params.n_dispositivos 0 }}<li><strong>Dispositivos vinculados:</strong> {{ .Params.n_dispositivos }}</li>{{ end }}
-      <li><strong>Ementa:</strong> transcrita como consta na fonte; pode estar truncada na origem (indicada por reticências).</li>
+    <h4 style="margin-top:14px">Navegação</h4>
+    <ul>
+      <li><a href="#texto-integral">Texto integral</a></li>
+      <li><a href="#tramitacao">Tramitação</a></li>
     </ul>
-  </details>
+  </aside>
+  <main class="doc-paper">
+    <p class="doc-tipo">{{ .Params.tipo_label }}{{ with .Params.ano }} · {{ . }}{{ end }}</p>
+    <h1 class="doc-titulo">{{ .Title }}</h1>
+    <p class="doc-subtitulo">{{ with .Params.situacao_label }}{{ . }}{{ else }}Situação não informada{{ end }}{{ with .Params.data }} · {{ . }}{{ end }}</p>
+
+    <div class="doc-meta">
+      {{ with .Params.classe_rotulo }}<span><strong>Classe:</strong> {{ . }}</span>{{ end }}
+      {{ with .Params.tema_rotulo }}<span><strong>Tema:</strong> {{ . }}</span>{{ end }}
+      {{ with .Params.objeto_rotulo }}<span><strong>Objeto:</strong> {{ . }}</span>{{ end }}
+      {{ with .Params.local_rotulo }}<span><strong>Local:</strong> {{ . }}</span>{{ end }}
+    </div>
+
+    <p class="doc-ementa"><strong>Ementa:</strong> {{ .Params.ementa }}</p>
+
+    {{ with .Params.autores }}
+    <p style="font-size:15px;color:#A4A194"><strong>Autoria:</strong>
+      {{ range $i, $a := . }}{{ if $i }}, {{ end }}<a href="/vereadores/{{ $a.slug }}/" style="color:#505650;font-weight:600">{{ $a.nome }}</a>{{ end }}
+    </p>
+    {{ end }}
+
+    {{ with .Params.pdf_url }}
+    <p style="margin:20px 0">
+      <a href="{{ . }}" target="_blank" rel="noopener"
+         style="display:inline-block;padding:12px 18px;background:#505650;color:#FFFFFF;border:1px solid #505650;font-weight:700;text-decoration:none;border-radius:4px">
+        Abrir o PDF original ↗
+      </a>
+      <span style="font-size:13px;color:#A4A194;margin-left:10px">{{ $.Params.pdf_arquivo }}</span>
+    </p>
+    {{ end }}
+
+    {{ with $pd }}
+    {{ if or .sessoes .votacao .destinatarios }}
+    <div class="panel" id="tramitacao">
+      <h3>Tramitação e votação</h3>
+      <p style="font-size:13px;color:#A4A194;margin:0 0 12px">Dados ligados a esta proposição a partir dos relatórios de sessão da Câmara.</p>
+      {{ with .votacao }}
+      <div class="panel" style="margin:0 0 12px">
+        <h3>Votação {{ .fase }}</h3>
+        <div class="row">
+          <span><strong>{{ .resultado }}</strong></span>
+          <span>{{ .favor }} a favor</span>
+          <span>{{ .contra }} contra</span>
+          <span>{{ .abstencoes }} abstenções</span>
+        </div>
+        {{ if .nominal }}
+        {{ $favor := where .nominal "voto" "A Favor" }}
+        {{ $contra := where .nominal "voto" "Contra" }}
+        {{ $abst := where .nominal "voto" "Abstenção" }}
+        {{ if $favor }}
+        <div class="voto-grupo favor"><span class="badge">{{ len $favor }}</span> A favor</div>
+        <div class="voto-nomes">
+          {{ range $favor }}<a href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
+        </div>
+        {{ end }}
+        {{ if $contra }}
+        <div class="voto-grupo contra"><span class="badge">{{ len $contra }}</span> Contra</div>
+        <div class="voto-nomes">
+          {{ range $contra }}<a href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
+        </div>
+        {{ end }}
+        {{ if $abst }}
+        <div class="voto-grupo abst"><span class="badge">{{ len $abst }}</span> Abstenção</div>
+        <div class="voto-nomes">
+          {{ range $abst }}<a href="/vereadores/{{ .slug }}/">{{ .nome }}</a>{{ end }}
+        </div>
+        {{ end }}
+        {{ end }}
+      </div>
+      {{ end }}
+      {{ if .sessoes }}
+      <div class="panel" style="margin:0 0 12px">
+        <h3>Sessões em que foi pautada</h3>
+        <ul class="rel-list">
+          {{ range .sessoes }}
+          <li><a href="/sessoes/{{ .slug }}/" style="color:#505650;font-weight:600">Sessão {{ .tipo }} {{ .numero }}/{{ substr .data 0 4 }}</a> — {{ .secao }} · {{ substr .data 8 2 }}/{{ substr .data 5 2 }}/{{ substr .data 0 4 }}</li>
+          {{ end }}
+        </ul>
+      </div>
+      {{ end }}
+      {{ if .destinatarios }}
+      <div class="panel" style="margin:0">
+        <h3>Destinatários</h3>
+        <div class="chips">
+          {{ range .destinatarios }}<span class="chip">{{ .nome }}{{ with .cargo }} · {{ . }}{{ end }}</span>{{ end }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+    {{ end }}
+    {{ end }}
+
+    <hr style="border:0;border-top:1px solid #D8D3C7;margin:24px 0">
+
+    <h2 id="texto-integral" style="font-family:Inter,sans-serif;font-size:18px;font-weight:800;margin:0 0 12px">Texto integral</h2>
+    {{ if .Content }}
+      {{ .Content }}
+    {{ else }}
+      <p style="color:#A4A194">
+        O texto desta proposição ainda não está disponível no acervo digital.
+        {{ with .Params.pdf_url }}O documento original está <a href="{{ . }}" target="_blank" rel="noopener" style="color:#505650;font-weight:600">neste PDF</a>.{{ else }}Não há PDF localizado para ela.{{ end }}
+      </p>
+    {{ end }}
+
+    <details style="margin-top:32px;font-size:14px;color:#A4A194">
+      <summary style="cursor:pointer;font-weight:700;color:#1C1C1A">Como esta página foi classificada</summary>
+      <ul style="margin-top:10px">
+        <li><strong>Classe do ato:</strong> {{ .Params.classe_rotulo }}{{ with .Params.classe_evidencia }} — {{ . }}{{ end }}</li>
+        {{ with .Params.tema }}<li><strong>Tema:</strong> {{ $.Params.tema_rotulo }}</li>{{ end }}
+        {{ with .Params.objeto_rotulo }}<li><strong>Objeto:</strong> {{ . }}</li>{{ end }}
+        {{ with .Params.local_rotulo }}<li><strong>Local:</strong> {{ . }} ({{ $.Params.local_tipo_rotulo }})</li>{{ end }}
+        {{ if gt .Params.n_dispositivos 0 }}<li><strong>Dispositivos vinculados:</strong> {{ .Params.n_dispositivos }}</li>{{ end }}
+        <li><strong>Ementa:</strong> transcrita como consta na fonte; pode estar truncada na origem (indicada por reticências).</li>
+      </ul>
+    </details>
+
+    <p style="margin-top:24px;font-size:13px;color:#A4A194"><a href="/proposicoes/" style="color:#505650;font-weight:700">← Todas as proposições</a></p>
+  </main>
 </div>
 {{ end }}
