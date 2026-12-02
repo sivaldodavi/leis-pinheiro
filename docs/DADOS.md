@@ -106,14 +106,7 @@ Os PDFs originais da Lei nº 2.981/2025 (PPA) e da Lei nº 2.467/2008 (Plano Dir
 
 ## Observações e qualidade
 
-Decisões e pendências da migração (antiga tabela `observacao`) estão em `docs/audit/observacao.json`. Exemplos de categorias:
-
-- **Correção do relatório** — ajustes feitos durante a migração;
-- **Exceção** — matérias que não entraram na base principal;
-- **Limitação** — decisões de escopo e dados que ficaram fora;
-- **Pendência de revisão** — autorias ou correspondências que precisam de conferência.
-
-Essas observações são parte da documentação viva da base. Antes de alterar uma regra de migração, consulte os registros existentes para não perder o contexto.
+As pendências de migração foram resolvidas e as observações removidas da base (a tabela `observacao` foi migrada para `docs/audit/observacao.json` e, em seguida, removida). As exceções restantes (matérias com ano inválido, LDO/PPA/Plano Diretor) estão documentadas em "Limitações conhecidas" abaixo.
 
 ## Limitações conhecidas
 
