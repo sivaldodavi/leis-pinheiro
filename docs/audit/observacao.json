@@ -1,0 +1,284 @@
+[
+ {
+  "id": 1,
+  "categoria": "Correção do relatório",
+  "descricao": "O LEIA-ME afirma que \"Projeto de Lei Complementar\" foi incluído. O banco não tem nenhum registro desse tipo (0). A afirmação está errada; o parser reconhece o padrão, mas nenhum item foi carregado com ele.",
+  "status": "Aberta"
+ },
+ {
+  "id": 2,
+  "categoria": "Correção do relatório",
+  "descricao": "O LEIA-ME diz 12 categorias de cargo. O código define 13, e 12 aparecem nos dados (Coordenador, Juiz e Dirigente de órgão incluídos conforme o caso). Verificar a contagem.",
+  "status": "Aberta"
+ },
+ {
+  "id": 3,
+  "categoria": "Correção do relatório",
+  "descricao": "O LEIA-ME associa as 3 votações sem votos nominais aos 3 rótulos de voto vazios (Antonio Willian Ramos dos Santos, João Jose Martins Frazão, Abdias de Jesus Silva). Isso NÃO foi verificado. As 3 votações sem votos nominais são de Projeto de Lei 12/2023, 16/2024 e 3/2025, sem contagem de votos registrada.",
+  "status": "Aberta"
+ },
+ {
+  "id": 4,
+  "categoria": "Pendência de revisão",
+  "descricao": "Possíveis pessoas duplicadas em destinatários, não fundidas: ANDRÉ LEÃO x ANDRE LEÃO COSTA SILVA; CARLOS ANDRÉ x CARLOS ANDRÉ COSTA SILVA; CARLOS ANDRÉ SILVA x CARLOS ANDRÉ COSTA SILVA; JOÃO LUCIANO x JOÃO LUCIANO SOARES x JOÃO LUCIANO SILVA SOARES; ANA PAULA DIAS NOVA ALVES x ANA PAULA LOBATO DIAS NOVA ALVES. Confirmar o nome oficial.",
+  "status": "Aberta"
+ },
+ {
+  "id": 5,
+  "categoria": "Pendência de revisão",
+  "descricao": "Grafia \"Eliseu Rodrigues Furtado\" unificada com \"Elizeu Rodrigues Furtado\" (364 ocorrências do nome correto x 2 da grafia alternativa). Confirmar se é a mesma pessoa.",
+  "status": "Aberta"
+ },
+ {
+  "id": 6,
+  "categoria": "Pendência de revisão",
+  "descricao": "Grafia \"Oziel MenezesS\" unificada com \"Oziel Menezes\" (correção de digitação presumida).",
+  "status": "Aberta"
+ },
+ {
+  "id": 7,
+  "categoria": "Limitação",
+  "descricao": "23 itens da Matérias da Ordem do Dia não têm registro de votação no PDF (sem resultado nem votos).",
+  "status": "Aberta"
+ },
+ {
+  "id": 8,
+  "categoria": "Limitação",
+  "descricao": "Destinatário identificado em 987 de 1.434 indicações (69%). As demais ficaram sem destinatário.",
+  "status": "Aberta"
+ },
+ {
+  "id": 9,
+  "categoria": "Limitação",
+  "descricao": "A seção \"Indicações\" também contém moções, requerimentos e projetos, porque o relatório organiza o expediente assim. A coluna secao indica só a seção, não o tipo da matéria.",
+  "status": "Aberta"
+ },
+ {
+  "id": 10,
+  "categoria": "Limitação",
+  "descricao": "2 linhas \"Autoria:\" nos relatórios 145 e 223 não foram vinculadas a nenhum item. Revisão manual necessária.",
+  "status": "Aberta"
+ },
+ {
+  "id": 11,
+  "categoria": "Exceção",
+  "descricao": "7 registros na tabela excecao: 4 cabeçalhos com número/ano digitado errado (137/204_, 333/025_, 333/026_, 382/206_) e 3 votos sem rótulo.",
+  "status": "Aberta"
+ },
+ {
+  "id": 12,
+  "categoria": "Correção aplicada",
+  "descricao": "Autoria defeituosa no relatório 145 (Indicação 270/2025): o nome \"Augusto Vinicius Martins de Araujoer. Herasmo Leite Soares\" foi dividido em Augusto Vinicius Martins de Araujo e Herasmo Leite Soares. Também foi unificado o fragmento \"Augusto\" (Indicação 832) ao mesmo vereador, e removidos os dois registros falsos de vereador. Confirmar contra o PDF original.",
+  "status": "Aberta"
+ },
+ {
+  "id": 13,
+  "categoria": "Pendência de revisão",
+  "descricao": "Correspondências entre vereadores do site (cmpinheiro.json) e do banco estão em site_vereador_correspondencia com confiança Alta, Média ou Baixa. Nada foi fundido. Confirmar, principalmente os de confiança Média e Baixa (diassis-serrao, fabricia-do-sindicato, jaelson-araujo, enesio-ferreira, edinildo, joao-do-vale).",
+  "status": "Aberta"
+ },
+ {
+  "id": 14,
+  "categoria": "Limitação",
+  "descricao": "Quatro vereadores do site sem correspondência no banco: lucas-do-beiradao, albininho, eduardo-da-ralpnet e sapo-da-kiola. Os nomes não aparecem nos relatórios de 2023 a 2026 carregados.",
+  "status": "Aberta"
+ },
+ {
+  "id": 15,
+  "categoria": "Limitação",
+  "descricao": "O site traz partido (ex.: PSD, PL, PP, PDT, PRD, PODE, SOLIDARIEDADE) apenas como prefixo do nome atual. Não há histórico de partido por período, então o partido não foi associado às sessões antigas.",
+  "status": "Aberta"
+ },
+ {
+  "id": 16,
+  "categoria": "Limitação",
+  "descricao": "lista_vereadores.txt tem 16 endereços de páginas de vereadores. Jaelson Araújo (jaelson-araujo) está no JSON mas não na lista. Nenhuma página HTML foi enviada, então só os dados do JSON foram carregados.",
+  "status": "Aberta"
+ },
+ {
+  "id": 17,
+  "categoria": "Limitação",
+  "descricao": "Os dados do site (tabelas site_*) cobrem 15 matérias de 2026. O banco tem 711 matérias de 2026 que não estão no site enviado. Duas autorias do site (MOC-058/2026 e MOC-064/2026) não foram confirmadas no banco, porque os vereadores Sapo da Kiola e Lucas do Beiradão não têm correspondência.",
+  "status": "Aberta"
+ },
+ {
+  "id": 18,
+  "categoria": "Limitação",
+  "descricao": "Tabela hubpolitico_vereador: 17 vereadores do mandato iniciado em 2025, com partido e votos de 2024, extraídos da página do HubPolítico. Os números de \"visualizações\" foram descartados por não serem votos. O campo votos_2024 foi lido a partir da string \"visualizações+votos\" (ex.: \"71.999\" = 7 visualizações + 1.999 votos).",
+  "status": "Aberta"
+ },
+ {
+  "id": 19,
+  "categoria": "Pendência de revisão",
+  "descricao": "As duas listas de vereadores em exercício não coincidem. Só no site da Câmara: Sapo da Kiola, Evilson de Jesus, Oziel Menezes e Enesio Ferreira. Só no HubPolítico: Elizeu de Tantan, Riba do Bom Viver, Guto e Professor Sandro Lima. Confirmar a composição atual da Câmara.",
+  "status": "Aberta"
+ },
+ {
+  "id": 20,
+  "categoria": "Pendência de revisão",
+  "descricao": "Divergência de partido para o mesmo vereador: Abdias de Jesus aparece sem partido no site da Câmara e como MOBILIZA no HubPolítico.",
+  "status": "Aberta"
+ },
+ {
+  "id": 21,
+  "categoria": "Pendência de revisão",
+  "descricao": "Elizeu de Tantan (HubPolítico, mais votado em 2024) provavelmente corresponde a Elizeu Rodrigues Furtado, a grafia mais frequente no banco. Confirmar; a correspondência foi marcada como sem correspondência por cautela.",
+  "status": "Aberta"
+ },
+ {
+  "id": 22,
+  "categoria": "Pendência de revisão",
+  "descricao": "Correspondências entre o HubPolítico e o banco estão em hubpolitico_correspondencia (6 Alta, 4 Média, 1 Baixa, 6 sem correspondência). Nada foi fundido.",
+  "status": "Aberta"
+ },
+ {
+  "id": 23,
+  "categoria": "Regra aplicada",
+  "descricao": "Partido consolidada em vereador_partido: quando uma fonte está vazia, vale a outra. Quando as fontes concordam, o partido é confirmado. Quando divergem, o campo fica vazio para decisão humana (nenhum caso ocorreu). Fontes: partido no nome do site da Câmara, partido nas autorias do site da Câmara (indica o partido na data da matéria) e partido no HubPolítico. Ex.: Abdias de Jesus, sem partido no site da Câmara, recebe MOBILIZA do HubPolítico.",
+  "status": "Aberta"
+ },
+ {
+  "id": 24,
+  "categoria": "Limitação",
+  "descricao": "Sapo da Kiola, Oziel Menezes e Evilson de Jesus têm partido só nas autorias das matérias do site da Câmara. Esse partido é o da data da matéria, não necessariamente o atual. Lucas do Beiradão e Edinildo também foram confirmados por mais de uma fonte.",
+  "status": "Aberta"
+ },
+ {
+  "id": 25,
+  "categoria": "Regra aplicada",
+  "descricao": "Instagram: incluídas apenas contas de vereadores, secretarias, Câmara, organizações locais e possíveis políticos locais. Contas pessoais e nacionais (ex.: Kim Kataguiri, Cleitinho Azevedo, Partido Missão) foram excluídas. A categorização foi feita pelo nome exibido, não por confirmação oficial.",
+  "status": "Aberta"
+ },
+ {
+  "id": 26,
+  "categoria": "Pendência de revisão",
+  "descricao": "Instagram: vereadores com correspondência Média ou Baixa no banco (Sandro Lima, Diassis, Jaelson, Joao Martins Do Vale, Enesio, Andre da Ralpnet) precisam de confirmação. Andre da Ralpnet tem nome diferente de Eduardo da Ralpnet e pode ser outra pessoa.",
+  "status": "Aberta"
+ },
+ {
+  "id": 27,
+  "categoria": "Pendência de revisão",
+  "descricao": "Instagram: Ze Filho, Paulinho Enfermeiro, Silvia Cruz e Fabio Vinicios estão como Não classificado. Não há evidência de cargo público nos nomes; verificar antes de publicar.",
+  "status": "Aberta"
+ },
+ {
+  "id": 28,
+  "categoria": "Limitação",
+  "descricao": "Instagram: Guto Araujo, Riba do Bom Viver e Albinho Araujo aparecem no HubPolítico ou no Instagram, mas não estão no banco de relatórios. Não foram fundidos.",
+  "status": "Aberta"
+ },
+ {
+  "id": 29,
+  "categoria": "Correção aplicada",
+  "descricao": "Instagram: andredaralpnet (Andre da Ralpnet) reclassificado como Prefeito, a partir do cadastro do prefeito. Antes estava como vereador com confiança baixa. Os demais perfis permanecem como estavam.",
+  "status": "Aberta"
+ },
+ {
+  "id": 30,
+  "categoria": "Pendência de revisão",
+  "descricao": "Prefeito aparece no banco de relatórios com nomes diferentes (ANDRÉ LEÃO COSTA SILVA, CARLOS ANDRÉ COSTA SILVA e outros). Confirmar se são a mesma pessoa antes de consolidar.",
+  "status": "Resolvida"
+ },
+ {
+  "id": 31,
+  "categoria": "Correção aplicada",
+  "descricao": "Prefeito unificado como Carlos André Costa Silva (PODE), a partir do cadastro do prefeito. Foram fundidas as variantes ANDRÉ LEÃO COSTA SILVA, CARLOS ANDRE COSTA SILVA, CARLOS ANDRÉ, ANDRÉ LEÃO e outras. Os cargos originais continuam em materia_destinatario.cargo_original.",
+  "status": "Aberta"
+ },
+ {
+  "id": 32,
+  "categoria": "Correção do relatório",
+  "descricao": "Migração: 1659 matérias casadas por tipo+número+ano, 5 por número+ano, 155 criadas como novas proposições e 6 com ano inválido não inseridas.",
+  "status": "Aberta"
+ },
+ {
+  "id": 33,
+  "categoria": "Limitação",
+  "descricao": "Migração: 97 proposições do site não aparecem nos relatórios de sessão e foram mantidas como estavam.",
+  "status": "Aberta"
+ },
+ {
+  "id": 34,
+  "categoria": "Limitação",
+  "descricao": "Migração: as tabelas site_*, hubpolitico_* e instagram_perfil ficaram apenas no banco de origem; o banco oficial recebeu as tabelas de sessão e as correspondências.",
+  "status": "Aberta"
+ },
+ {
+  "id": 35,
+  "categoria": "Exceção",
+  "descricao": "Migração: matéria Indicação 172/202 tem ano inválido e não entrou em proposicoes.",
+  "status": "Aberta"
+ },
+ {
+  "id": 36,
+  "categoria": "Exceção",
+  "descricao": "Migração: matéria Indicação 205/5202 tem ano inválido e não entrou em proposicoes.",
+  "status": "Aberta"
+ },
+ {
+  "id": 37,
+  "categoria": "Exceção",
+  "descricao": "Migração: matéria Indicação 275/2202 tem ano inválido e não entrou em proposicoes.",
+  "status": "Aberta"
+ },
+ {
+  "id": 38,
+  "categoria": "Exceção",
+  "descricao": "Migração: matéria Indicação 542/5025 tem ano inválido e não entrou em proposicoes.",
+  "status": "Aberta"
+ },
+ {
+  "id": 39,
+  "categoria": "Exceção",
+  "descricao": "Migração: matéria Indicação 121/2202 tem ano inválido e não entrou em proposicoes.",
+  "status": "Aberta"
+ },
+ {
+  "id": 40,
+  "categoria": "Exceção",
+  "descricao": "Migração: matéria Indicação 320/2202 tem ano inválido e não entrou em proposicoes.",
+  "status": "Aberta"
+ },
+ {
+  "id": 41,
+  "categoria": "Pendência de revisão",
+  "descricao": "Migração: vereador Lindoarte de Sousa Ferreira não tinha autor correspondente no site; perfil novo criado (autor_id 3448).",
+  "status": "Aberta"
+ },
+ {
+  "id": 42,
+  "categoria": "Pendência de revisão",
+  "descricao": "Migração: vereador Stelio Castro Cordeiro não tinha autor correspondente no site; perfil novo criado (autor_id 3449).",
+  "status": "Aberta"
+ },
+ {
+  "id": 43,
+  "categoria": "Limitação",
+  "descricao": "Migração: vereador Stelio Castro Cordeiro não tem matéria de autoria nos relatórios; presença e votos ficam disponíveis, mas sem matérias próprias.",
+  "status": "Aberta"
+ },
+ {
+  "id": 44,
+  "categoria": "Limitação",
+  "descricao": "Migração: os 300 PDFs dos relatórios foram copiados para /opt/servidor/data/servicos/camara/relatorios/ e não são referenciados pelo site.",
+  "status": "Resolvida"
+ },
+ {
+  "id": 45,
+  "categoria": "Pendência de revisão",
+  "descricao": "LDO 2027 — Lei nº 3.001/2026: o banco auxiliar ldo_pinheiro_2027.db foi importado ao D1 em tabelas ldo_2027_*_ocr. A extração contém erros de OCR e inconsistências numéricas; 25 das 421 ações não têm meta física e uma não tem custo. Conferir os 50 artigos e as tabelas contra LDO.pdf antes de publicar ou usar no Mapa. No site de leis, manter por ora apenas metadados e PDF original.",
+  "status": "Aberta"
+ },
+ {
+  "id": 46,
+  "categoria": "Pendência de revisão",
+  "descricao": "Plano Diretor — Lei nº 2.467/2008: PDF original disponível no R2 em documentos/planejamento/Plano_Diretor_Lei_2467_2008.pdf. A transcrição permanece oculta; OCR e alterações posteriores da lei não serão revisados nesta etapa e ficam pendentes para momento futuro.",
+  "status": "Aberta"
+ },
+ {
+  "id": 47,
+  "categoria": "Pendência de revisão",
+  "descricao": "PPA 2026–2029 — Lei nº 2.981/2025: PDF original disponível no R2 em documentos/planejamento/PPA_2026-2029_Lei_2981_2025.pdf. OCR não processado nesta etapa. Manter apenas metadados e PDF; eventual extração/revisão fica pendente para momento futuro.",
+  "status": "Aberta"
+ }
+]

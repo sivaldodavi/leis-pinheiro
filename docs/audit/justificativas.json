@@ -1,0 +1,6297 @@
+[
+ {
+  "proposicao_id": 4,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 5,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 6,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 7,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 8,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 9,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 11,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 16,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 21,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 24,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 25,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 26,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 27,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 28,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 29,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 30,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 31,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 32,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 33,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 34,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 35,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 38,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 39,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 40,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 41,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 42,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 43,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 51,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 52,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 53,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 54,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 55,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 57,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 58,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 62,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 69,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 72,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 73,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 75,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 76,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 84,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 90,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 91,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 96,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 98,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 99,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 100,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 104,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 105,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 106,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 107,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 109,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 111,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 113,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 114,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 117,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 120,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 125,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 126,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 128,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 132,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 134,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 135,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 136,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 137,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 147,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 157,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 158,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 169,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 171,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 173,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 175,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 177,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 191,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 193,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 194,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 195,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 196,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 203,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 205,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 206,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 207,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 208,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 209,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 221,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 222,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 223,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 239,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 245,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 246,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 251,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 255,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 256,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 257,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 260,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 265,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 269,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 270,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 280,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 282,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 283,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 284,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 285,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 286,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 290,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 299,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 300,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 317,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 324,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 329,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 330,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 331,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 332,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 333,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 334,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 338,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 339,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 340,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 341,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 345,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 346,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 347,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 361,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 363,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 364,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 365,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 367,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 368,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 381,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 385,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 387,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 395,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 407,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 409,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 410,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 411,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 412,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 413,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 414,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 422,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 423,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 424,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 425,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 426,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 427,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 428,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 429,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 430,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 432,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 433,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 434,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 435,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 437,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 438,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 439,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 440,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 441,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 442,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 443,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 444,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 445,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 446,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 447,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 448,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 449,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 450,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 451,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 452,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 453,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 454,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 455,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 456,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 458,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 459,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 460,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 461,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 462,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 463,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 464,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 465,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 466,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 467,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 469,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 470,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 471,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 472,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 473,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 474,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 475,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 476,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 477,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 478,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 479,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 480,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 481,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 482,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 483,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 484,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 485,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 487,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 488,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 489,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 490,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 491,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 492,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 493,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 494,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 497,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 498,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 499,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 500,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 501,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 502,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 503,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 504,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 505,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 506,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 507,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 509,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 510,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 511,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 512,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 513,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 514,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 515,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 516,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 517,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 518,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 519,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 520,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 521,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 522,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 523,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 524,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 525,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 526,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 527,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 528,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 529,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 530,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 531,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 532,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 533,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 534,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 535,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 536,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 537,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 538,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 539,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 542,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 543,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 544,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 545,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 546,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 547,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 548,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 551,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 552,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 553,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 554,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 555,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 556,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 558,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 559,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 560,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 561,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 562,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 563,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 564,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 565,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 566,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 567,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 568,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 569,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 570,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 571,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 572,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 573,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 574,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 575,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 576,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 577,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 578,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 579,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 580,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 581,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 582,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 583,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 584,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 585,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 586,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 588,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 589,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 590,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 591,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 592,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 593,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 594,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 595,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 596,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 597,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 598,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 599,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 601,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 602,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 603,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 604,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 605,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 606,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 607,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 608,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 609,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 610,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 611,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 612,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 613,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 614,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 615,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 616,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 617,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 619,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 621,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 622,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 623,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 624,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 625,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 626,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 627,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 628,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 630,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 631,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 632,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 633,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 634,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 635,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 636,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 637,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 639,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 642,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 643,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 644,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 645,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 646,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 647,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 648,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 649,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 650,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 651,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 652,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 653,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 654,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 655,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 656,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 657,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 658,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 659,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 660,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 661,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 662,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 663,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 664,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 665,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 666,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 667,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 668,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 669,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 670,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 671,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 672,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 673,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 674,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 676,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 677,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 678,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 679,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 680,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 681,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 682,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 683,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 684,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 685,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 686,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 689,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 690,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 691,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 692,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 693,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 695,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 697,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 698,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 699,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 700,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 702,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 703,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 704,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 706,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 708,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 710,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 711,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 712,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 713,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 714,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 715,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 716,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 717,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 718,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 719,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 721,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 722,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 723,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 724,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 727,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 728,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 729,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 730,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 731,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 732,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 733,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 734,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 735,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 736,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 737,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 738,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 739,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 740,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 741,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 742,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 743,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 744,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 745,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 746,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 747,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 748,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 749,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 750,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 751,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 752,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 753,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 755,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 756,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 757,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 758,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 759,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 760,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 761,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 762,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 763,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 764,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 767,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 768,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 769,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 770,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 772,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 773,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 774,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 775,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 777,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 778,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 780,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 781,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 782,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 783,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 784,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 785,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 786,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 787,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 788,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 789,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 793,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 794,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 795,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 796,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 797,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 798,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 799,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 802,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 803,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 805,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 806,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 807,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 808,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 809,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 810,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 812,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 813,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 814,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 815,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 816,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 817,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 818,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 819,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 820,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 821,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 822,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 825,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 826,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 829,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 830,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 831,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 832,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 833,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 834,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 837,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 838,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 839,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 840,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 841,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 842,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 843,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 846,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 847,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 848,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 849,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 850,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 851,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 852,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 853,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 854,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 855,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 856,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1757,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1758,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1759,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1761,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1762,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1763,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1764,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1765,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1767,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1768,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1769,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1770,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1771,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1772,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1773,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1774,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1775,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1777,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1778,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1779,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1783,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1784,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1785,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1786,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1787,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1788,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1789,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1790,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1791,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1792,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1793,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1794,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1795,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1796,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1797,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1798,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1799,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1800,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1801,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1802,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1803,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1804,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1805,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1806,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1807,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1808,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1810,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1811,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1812,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1813,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1814,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1815,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1816,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1818,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1819,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1820,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1821,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1822,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1823,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1824,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1825,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1826,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1827,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1828,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1829,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1830,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1831,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1832,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1833,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1834,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1835,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1836,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1837,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1838,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1840,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1843,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1844,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1845,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1847,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1848,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1849,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1850,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1851,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1852,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1853,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1855,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1857,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1858,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1859,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1860,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1861,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1863,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1864,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1865,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1866,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1867,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1868,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1869,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1870,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1871,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1872,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1874,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1875,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1876,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1877,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1878,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1879,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1880,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1881,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1885,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1892,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1893,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1897,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1898,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1900,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1901,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1902,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1903,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1904,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1905,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1906,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1907,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1914,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1915,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1916,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1917,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1919,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1920,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1921,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1922,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1923,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1924,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1925,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1926,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1927,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1929,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1930,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1931,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1932,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1933,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1934,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1935,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1936,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1937,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1938,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1940,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1941,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1942,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1943,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1945,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1946,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1947,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1948,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1949,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1950,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1951,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1954,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1955,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1956,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1957,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1958,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1960,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1961,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1962,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1963,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1964,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1965,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1966,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1967,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1968,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1971,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1972,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1973,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1975,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1976,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1978,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1979,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1980,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1981,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1986,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1987,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1988,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1989,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1990,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1991,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1995,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1996,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1997,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1998,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 1999,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2000,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2001,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2002,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2003,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2004,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2005,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2008,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2009,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2012,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2013,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2015,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2016,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2018,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2019,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2020,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2021,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2022,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2023,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2024,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2025,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2026,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2029,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2030,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2031,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2032,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2033,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2034,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2035,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2036,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2037,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2038,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2039,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2041,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2042,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2043,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2044,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2045,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2046,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2047,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2048,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2049,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2050,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2052,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2055,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2057,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2058,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2059,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2060,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2061,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2062,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2063,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2064,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2065,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2066,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2067,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2068,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2069,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2071,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2072,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2073,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2074,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2075,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2076,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2077,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2078,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2079,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2080,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2081,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2082,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2083,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2084,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2086,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2087,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2089,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2090,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2091,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2092,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2094,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2095,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2096,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2097,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2098,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2099,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2101,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2102,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2103,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2104,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2105,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2106,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2107,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2108,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2116,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2117,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2118,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2119,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2120,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2121,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2122,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2123,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2124,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2125,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2126,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2127,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2128,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2129,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2130,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2131,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2132,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2133,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2134,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2135,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2136,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2137,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2138,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2139,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2140,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2141,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2142,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2143,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2144,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2145,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2146,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2147,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2148,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2149,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2150,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2151,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2152,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2153,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2154,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2155,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2156,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2157,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2158,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2159,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2160,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2161,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2162,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2163,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2166,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2167,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2168,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2169,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2170,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2171,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2172,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2173,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2174,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2175,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2176,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2177,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2178,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2179,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2180,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2181,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2182,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2183,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2184,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2185,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2186,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2187,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2188,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2190,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2191,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2192,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2193,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2196,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2197,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2198,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2199,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2200,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2201,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2202,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2203,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2204,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2205,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2206,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2207,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2208,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2209,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2210,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2211,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2212,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2213,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2214,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2215,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2216,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2217,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2218,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2219,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2220,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2221,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2222,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2223,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2224,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2225,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2226,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2227,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2228,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2229,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2230,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2231,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2234,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2235,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2236,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2237,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2238,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2239,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2240,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2241,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2242,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2243,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2244,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2245,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2246,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2247,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2248,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2251,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2254,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2255,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2256,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2257,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2258,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2259,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2260,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2261,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2262,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2263,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2264,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2265,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2266,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2267,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2268,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2269,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2270,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2271,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2272,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2273,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2274,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2275,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2276,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2277,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2278,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2279,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2280,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2281,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2282,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2283,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2284,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2285,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2286,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2287,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2288,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2289,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2290,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2291,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2292,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2293,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2294,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2296,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2297,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2298,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2299,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2300,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2301,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2302,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2303,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2304,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2305,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2306,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2307,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2308,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2309,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2310,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2311,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2312,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2313,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2314,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2315,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2316,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2317,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2318,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2319,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2320,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2321,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2322,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2323,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2324,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2325,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2326,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2327,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2328,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2329,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2331,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2332,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2333,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2334,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2335,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2336,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2337,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2338,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2339,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2340,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2341,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2342,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2343,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2344,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2345,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2346,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2353,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2354,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2355,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2356,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2357,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2358,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2359,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2360,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2361,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2362,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2363,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2366,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2367,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2368,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2369,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2370,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2371,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2372,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2373,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2374,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2375,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2376,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2377,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2378,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2379,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2380,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2381,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2382,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2383,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2384,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2385,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2386,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2387,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2388,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2389,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2390,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2391,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2392,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2394,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2395,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2396,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2397,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2398,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2401,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2402,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2403,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2404,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2406,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2407,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2408,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2409,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2410,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2411,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2416,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2417,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2418,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2419,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2420,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2421,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2422,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2423,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2424,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2425,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2426,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2427,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2430,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2431,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2432,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2434,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2435,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2436,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2437,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2438,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2439,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2442,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2443,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2444,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2445,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2446,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2447,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2448,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2449,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2450,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2454,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2455,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2456,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2457,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2458,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2459,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2462,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2464,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2465,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2466,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2467,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2468,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2471,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2472,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2473,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2474,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2475,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2476,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2477,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2478,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2479,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2480,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2481,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2482,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2483,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2484,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2485,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2486,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2487,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2488,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2489,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2490,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2491,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2492,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2493,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2494,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2495,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2496,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2497,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2498,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2500,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2501,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2502,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2503,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2504,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2505,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2506,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2507,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2508,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2509,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2510,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2511,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2512,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2513,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2514,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2515,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2516,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2517,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2518,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2519,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2520,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2521,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2522,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2523,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2524,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2525,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2526,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2527,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2528,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2529,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2530,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2531,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2532,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2533,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2534,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2535,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2538,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2539,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2540,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2541,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2542,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2543,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2547,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2548,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2549,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2550,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2551,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2552,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2553,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2554,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2555,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2556,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2557,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2558,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2559,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2560,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2561,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2562,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2564,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2565,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2567,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2568,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2569,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2570,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2571,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2573,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2574,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2575,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2576,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2577,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2578,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2579,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2580,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2581,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2582,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2583,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2584,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2585,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2586,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2587,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2588,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2589,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2590,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2591,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2592,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2593,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2594,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2595,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2596,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2597,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2599,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2600,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2601,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2604,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2605,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2606,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2607,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2608,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2609,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2610,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2611,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2623,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2624,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2625,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2628,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2629,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2630,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2631,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2632,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2633,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2634,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2637,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2643,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2645,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2647,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2648,
+  "justificativa": null,
+  "origem": "texto_integral"
+ },
+ {
+  "proposicao_id": 2657,
+  "justificativa": null,
+  "origem": "normas"
+ }
+]

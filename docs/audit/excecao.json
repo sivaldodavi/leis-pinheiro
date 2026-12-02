@@ -1,0 +1,51 @@
+[
+ {
+  "id": 1,
+  "arquivo_id": 201,
+  "secao": "Matérias da Ordem do Dia",
+  "motivo": "rótulo de voto desconhecido: ''",
+  "trecho": "Antonio Willian Ramos dos Santos"
+ },
+ {
+  "id": 2,
+  "arquivo_id": 263,
+  "secao": "Indicações",
+  "motivo": "tipo ou número não identificado",
+  "trecho": "Indicação 137/204_"
+ },
+ {
+  "id": 3,
+  "arquivo_id": 64,
+  "secao": "Indicações",
+  "motivo": "tipo ou número não identificado",
+  "trecho": "Indicação 333/025_"
+ },
+ {
+  "id": 4,
+  "arquivo_id": 92,
+  "secao": "Matérias da Ordem do Dia",
+  "motivo": "rótulo de voto desconhecido: ''",
+  "trecho": "João Jose Martins Frazão"
+ },
+ {
+  "id": 5,
+  "arquivo_id": 154,
+  "secao": "Indicações",
+  "motivo": "tipo ou número não identificado",
+  "trecho": "Indicação 333/026_"
+ },
+ {
+  "id": 6,
+  "arquivo_id": 161,
+  "secao": "Indicações",
+  "motivo": "tipo ou número não identificado",
+  "trecho": "Indicação 382/206_"
+ },
+ {
+  "id": 7,
+  "arquivo_id": 202,
+  "secao": "Matérias da Ordem do Dia",
+  "motivo": "rótulo de voto desconhecido: ''",
+  "trecho": "Abdias de Jesus Silva"
+ }
+]

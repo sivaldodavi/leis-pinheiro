@@ -1,0 +1,212 @@
+[
+ {
+  "vereador_id": 1,
+  "canonico_id": 2,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 2,
+  "canonico_id": 2,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 3,
+  "canonico_id": 3,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 4,
+  "canonico_id": 4,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 6,
+  "canonico_id": 6,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 8,
+  "canonico_id": 8,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 9,
+  "canonico_id": 9,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 10,
+  "canonico_id": 10,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 11,
+  "canonico_id": 11,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 12,
+  "canonico_id": 12,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 13,
+  "canonico_id": 13,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 14,
+  "canonico_id": 14,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 15,
+  "canonico_id": 15,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 16,
+  "canonico_id": 16,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 17,
+  "canonico_id": 18,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 18,
+  "canonico_id": 18,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 19,
+  "canonico_id": 18,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 20,
+  "canonico_id": 22,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 21,
+  "canonico_id": 22,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 22,
+  "canonico_id": 22,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 23,
+  "canonico_id": 23,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 24,
+  "canonico_id": 25,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 25,
+  "canonico_id": 25,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 26,
+  "canonico_id": 26,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 27,
+  "canonico_id": 27,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 28,
+  "canonico_id": 28,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 29,
+  "canonico_id": 30,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 30,
+  "canonico_id": 30,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 31,
+  "canonico_id": 31,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 32,
+  "canonico_id": 33,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 33,
+  "canonico_id": 33,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 34,
+  "canonico_id": 34,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 35,
+  "canonico_id": 35,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 36,
+  "canonico_id": 36,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 37,
+  "canonico_id": 38,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 38,
+  "canonico_id": 38,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 39,
+  "canonico_id": 39,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 40,
+  "canonico_id": 41,
+  "motivo": "grafia curta/duplicada"
+ },
+ {
+  "vereador_id": 41,
+  "canonico_id": 41,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 42,
+  "canonico_id": 42,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 43,
+  "canonico_id": 43,
+  "motivo": "registro canônico"
+ },
+ {
+  "vereador_id": 44,
+  "canonico_id": 44,
+  "motivo": "registro canônico"
+ }
+]
