@@ -55,7 +55,7 @@ Snapshot publicado em **01/12/2026**:
 | Dispositivos publicados | 1.252 |
 | Proposições | 1.911 |
 | Autores | 34 |
-| Vereadores | 42 |
+| Vereadores | 33 |
 | Sessões plenárias | 246 |
 | Presenças registradas | 3.205 |
 | Matérias de sessão | 1.825 |

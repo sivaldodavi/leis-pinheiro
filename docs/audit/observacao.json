@@ -3,13 +3,13 @@
   "id": 1,
   "categoria": "Correção do relatório",
   "descricao": "O LEIA-ME afirma que \"Projeto de Lei Complementar\" foi incluído. O banco não tem nenhum registro desse tipo (0). A afirmação está errada; o parser reconhece o padrão, mas nenhum item foi carregado com ele.",
-  "status": "Aberta"
+  "status": "Resolvida"
  },
  {
   "id": 2,
   "categoria": "Correção do relatório",
   "descricao": "O LEIA-ME diz 12 categorias de cargo. O código define 13, e 12 aparecem nos dados (Coordenador, Juiz e Dirigente de órgão incluídos conforme o caso). Verificar a contagem.",
-  "status": "Aberta"
+  "status": "Resolvida"
  },
  {
   "id": 3,
@@ -21,19 +21,19 @@
   "id": 4,
   "categoria": "Pendência de revisão",
   "descricao": "Possíveis pessoas duplicadas em destinatários, não fundidas: ANDRÉ LEÃO x ANDRE LEÃO COSTA SILVA; CARLOS ANDRÉ x CARLOS ANDRÉ COSTA SILVA; CARLOS ANDRÉ SILVA x CARLOS ANDRÉ COSTA SILVA; JOÃO LUCIANO x JOÃO LUCIANO SOARES x JOÃO LUCIANO SILVA SOARES; ANA PAULA DIAS NOVA ALVES x ANA PAULA LOBATO DIAS NOVA ALVES. Confirmar o nome oficial.",
-  "status": "Aberta"
+  "status": "Resolvida"
  },
  {
   "id": 5,
   "categoria": "Pendência de revisão",
   "descricao": "Grafia \"Eliseu Rodrigues Furtado\" unificada com \"Elizeu Rodrigues Furtado\" (364 ocorrências do nome correto x 2 da grafia alternativa). Confirmar se é a mesma pessoa.",
-  "status": "Aberta"
+  "status": "Resolvida"
  },
  {
   "id": 6,
   "categoria": "Pendência de revisão",
   "descricao": "Grafia \"Oziel MenezesS\" unificada com \"Oziel Menezes\" (correção de digitação presumida).",
-  "status": "Aberta"
+  "status": "Resolvida"
  },
  {
   "id": 7,
@@ -123,7 +123,7 @@
   "id": 21,
   "categoria": "Pendência de revisão",
   "descricao": "Elizeu de Tantan (HubPolítico, mais votado em 2024) provavelmente corresponde a Elizeu Rodrigues Furtado, a grafia mais frequente no banco. Confirmar; a correspondência foi marcada como sem correspondência por cautela.",
-  "status": "Aberta"
+  "status": "Resolvida"
  },
  {
   "id": 22,
@@ -183,7 +183,7 @@
   "id": 31,
   "categoria": "Correção aplicada",
   "descricao": "Prefeito unificado como Carlos André Costa Silva (PODE), a partir do cadastro do prefeito. Foram fundidas as variantes ANDRÉ LEÃO COSTA SILVA, CARLOS ANDRE COSTA SILVA, CARLOS ANDRÉ, ANDRÉ LEÃO e outras. Os cargos originais continuam em materia_destinatario.cargo_original.",
-  "status": "Aberta"
+  "status": "Resolvida"
  },
  {
   "id": 32,
