@@ -112,36 +112,31 @@
   var status=document.getElementById('busca-status');
   var box=document.getElementById('busca-resultados');
   if(!input) return;
-  var partes=[], loaded=false;
   function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
-  function ensureLoaded(cb){
-    if(loaded){ cb(); return; }
-    if(status) status.textContent='Carregando índice...';
-    fetch('/dados/busca.json').then(function(r){return r.json();}).then(function(d){partes=d.partes||[]; loaded=true; if(status) status.textContent='Índice carregado: '+partes.length+' trechos. Digite para buscar.'; cb();}).catch(function(){if(status) status.textContent='Não foi possível carregar o índice.';});
-  }
+  var timer=null;
   input.addEventListener('input', function(){
-    var q=norm(input.value.trim());
+    var q=input.value.trim();
     box.innerHTML='';
     if(q.length<2){ if(status) status.textContent='Digite pelo menos 2 caracteres.'; return; }
-    ensureLoaded(function(){
-      var res=[];
-      for(var i=0;i<partes.length;i++){
-        var p=partes[i];
-        if(norm(p.texto).indexOf(q)!==-1 || norm(p.norma_numero).indexOf(q)!==-1 || norm(p.rotulo||'').indexOf(q)!==-1 || norm(p.identificador||'').indexOf(q)!==-1){
-          res.push(p);
-          if(res.length>=60) break;
-        }
-      }
-      if(status) status.textContent=res.length+' resultado(s)';
-      res.forEach(function(p){
-        var a=document.createElement('a');
-        a.href='/normas/'+p.norma_slug+'/#'+p.anchor;
-        a.style.display='block'; a.style.padding='10px 12px'; a.style.border='2px solid #EAE6DF'; a.style.background='#1C1C1A'; a.style.color='#EAE6DF'; a.style.textDecoration='none';
-        var snip=(p.texto||'').slice(0,180);
-        a.innerHTML='<strong>'+p.norma_numero+' — '+(p.rotulo||'')+' '+(p.identificador||'')+'</strong><br><span style="font-size:14px;color:#A4A194">'+snip+(snip.length>=180?'…':'')+'</span>';
-        box.appendChild(a);
-      });
-    });
+    if(status) status.textContent='Buscando...';
+    clearTimeout(timer);
+    timer=setTimeout(function(){
+      fetch('/api/busca?q='+encodeURIComponent(q)+'&limit=60')
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var res=d.itens||[];
+          if(status) status.textContent=res.length+' resultado(s)';
+          res.forEach(function(p){
+            var a=document.createElement('a');
+            a.href='/normas/'+p.norma_slug+'/#'+p.anchor;
+            a.style.display='block'; a.style.padding='10px 12px'; a.style.border='2px solid #EAE6DF'; a.style.background='#1C1C1A'; a.style.color='#EAE6DF'; a.style.textDecoration='none';
+            var snip=(p.texto||'').slice(0,180);
+            a.innerHTML='<strong>'+p.norma_numero+' — '+(p.rotulo||'')+' '+(p.identificador||'')+'</strong><br><span style="font-size:14px;color:#A4A194">'+snip+(snip.length>=180?'…':'')+'</span>';
+            box.appendChild(a);
+          });
+        })
+        .catch(function(){ if(status) status.textContent='Não foi possível buscar.'; });
+    }, 250);
   });
   var qp=new URLSearchParams(window.location.search).get('q');
   if(qp){ input.value=qp; input.dispatchEvent(new Event('input')); }
