@@ -65,6 +65,7 @@ input.search{flex:1;min-width:280px;padding:16px 20px;font-size:17px;border:2px 
 .meter div{height:100%}
 .legend{display:flex;gap:32px;flex-wrap:wrap;margin-top:12px;font-size:15px;font-weight:500}
 .content{padding:40px 48px 72px;max-width:900px}
+.content-documento{max-width:1080px}
 .content h1{font-size:40px;font-weight:800;letter-spacing:-.02em;margin:0 0 16px}
 .content h2{font-size:24px;font-weight:800;margin:32px 0 12px}
 .content h3{font-size:18px;font-weight:700;margin:20px 0 8px}
@@ -221,25 +222,28 @@ input.search,.profile-btn,.chip,.filter-grid select,.filter-grid input,.share a,
   .callout{grid-template-columns:1fr}.bar-row{grid-template-columns:minmax(100px,150px) minmax(0,1fr) 42px}
 }
 @media(max-width:720px){h1.hero{font-size:40px}.wrap{padding:0 20px}header.site{padding:20px}.section{padding:40px 20px 16px}.content{padding:40px 20px 72px}.stats-strip{grid-template-columns:1fr 1fr}.profile-hero{grid-template-columns:1fr}.avatar,.avatar-fallback{width:120px}.profile-name{font-size:32px}.verbcard{padding:18px}}
-.texto-legal{background:#FFFFFF;color:#1A1A1A;padding:34px 40px;border:1px solid #C9C3B3;margin:24px 0;font-size:17px;line-height:1.75;font-family:Inter,system-ui,sans-serif}
-.texto-legal h2{font-size:22px;font-weight:800;margin:24px 0 10px;color:#1A1A1A}
-.texto-legal h3{font-size:18px;font-weight:700;margin:18px 0 6px;color:#1A1A1A}
-.texto-legal p{margin:0 0 12px;color:#1A1A1A;font-size:17px;line-height:1.75}
-.texto-legal .texto-paragrafo{margin:0 0 12px}
-.texto-legal .texto-titulo{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin:20px 0 8px;color:#444}
-.texto-legal .dispositivo{margin:0 0 18px;scroll-margin-top:24px;padding:0}
-.texto-legal .dispositivo-titulo{font-size:19px;font-weight:800;margin:0 0 6px;color:#1A1A1A}
-.texto-legal .dispositivo-status{font-size:13px;color:#555;margin:0 0 6px;font-style:italic}
-.texto-legal .texto-identificador{font-weight:700;color:#1A1A1A}
+.texto-legal{background:#FFFFFF;color:#1C1C1A;padding:40px 48px;border:1px solid #D8D3C7;margin:24px 0;font-size:18px;line-height:1.8;font-family:Inter,system-ui,sans-serif;max-width:100%}
+.texto-legal .texto-cabecalho{margin:0 0 24px;padding:0 0 16px;border-bottom:2px solid #1C1C1A}
+.texto-legal .texto-ato{margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#555}
+.texto-legal .texto-ementa{margin:0 0 10px;font-size:24px;font-weight:800;line-height:1.25;color:#1C1C1A}
+.texto-legal .texto-meta{margin:0;font-size:14px;color:#555}
+.texto-legal p{margin:0 0 14px;color:#1C1C1A;font-size:18px;line-height:1.8}
+.texto-legal .texto-paragrafo{margin:0 0 14px;text-align:justify}
+.texto-legal .dispositivo{margin:0 0 18px;scroll-margin-top:24px}
+.texto-legal .dispositivo-rotulo{font-weight:800;color:#1C1C1A;margin-right:6px}
+.texto-legal .dispositivo-rotulo-sub{font-weight:700;color:#1C1C1A;margin-right:6px}
+.texto-legal .dispositivo-rotulo-linha{margin:0 0 6px}
+.texto-legal .dispositivo-rotulo-linha .dispositivo-rotulo{font-size:19px}
+.texto-legal .texto-paragrafo:has(.dispositivo-rotulo-sub){padding-left:28px;text-indent:-28px}
 .texto-legal .texto-indisponivel{color:#555;font-style:italic}
-.texto-legal .sumario-legislativo{margin:0 0 20px;padding:12px 16px;border:1px solid #C9C3B3;background:#F7F4EC}
-.texto-legal .sumario-legislativo summary{cursor:pointer;font-weight:700;color:#1A1A1A}
-.texto-legal .sumario-legislativo ol{margin:10px 0 0 20px}
+.texto-legal .sumario-legislativo{margin:0 0 24px;padding:14px 18px;border:1px solid #D8D3C7;background:#F7F4EC}
+.texto-legal .sumario-legislativo summary{cursor:pointer;font-weight:700;color:#1C1C1A}
+.texto-legal .sumario-legislativo ol{margin:10px 0 0 22px}
 .texto-legal .sumario-legislativo li{margin:0 0 4px;font-size:15px}
 @media print{
   header.site,footer.site,nav.site,.share,.sumario-legislativo{display:none !important}
   body{background:#fff !important;color:#111 !important}
-  .wrap,.content{max-width:none !important;padding:0 !important}
+  .wrap,.content,.content-documento{max-width:none !important;padding:0 !important}
   .texto-legal{border:0 !important;padding:0 !important;margin:0 !important;background:#fff !important;color:#111 !important}
   a{color:#111 !important;text-decoration:none !important}
 }

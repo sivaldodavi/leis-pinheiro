@@ -11,6 +11,22 @@ DB = Path(os.environ.get("LEIS_DB", BASE / "db" / "legislacao_pinheiro.db"))
 TEXTOS = BASE / "textos"
 TITULO_LINHA = re.compile(r"^[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9 ,.\-ºª]{3,42}$")
 
+NORMA_TIPO_LABEL = {
+    "lei_organica": "Lei Orgânica", "codigo_posturas": "Código de Posturas",
+    "decreto_legislativo": "Decreto Legislativo", "resolucao": "Resolução",
+    "portaria": "Portaria", "lei_ordinaria": "Lei Ordinária",
+    "regimento_interno": "Regimento Interno",
+}
+PROP_TIPO_LABEL = {
+    "indicacao": "Indicação", "mocao": "Moção", "requerimento": "Requerimento",
+    "projeto_lei_ordinaria": "Projeto de Lei Ordinária",
+    "projeto_lei_legislativo": "Projeto de Lei do Legislativo",
+    "projeto_decreto_legislativo": "Projeto de Decreto Legislativo",
+    "projeto_resolucao": "Projeto de Resolução",
+    "emenda_lei_organica": "Emenda à Lei Orgânica",
+    "prestacao_contas_executivo": "Prestação de Contas do Executivo",
+}
+
 
 def slugify(value):
     value = unicodedata.normalize("NFKD", (value or "").strip().lower())
@@ -62,34 +78,61 @@ def body_paragraphs(text, class_name, searchable=None):
     return result
 
 
+def normalizar_rotulo(rotulo):
+    rotulo = (rotulo or "").strip()
+    if re.match(r"^Art\.?\s*\d+[OA]$", rotulo):
+        rotulo = rotulo[:-1] + "º"
+    return rotulo
+
+
+def tirar_rotulo(texto, rotulo):
+    if not texto or not rotulo:
+        return texto
+    padrao = re.compile(
+        r"^\s*" + re.escape(rotulo) + r"\s*[-–—.:]*\s*", re.IGNORECASE
+    )
+    return padrao.sub("", texto, count=1).strip() or texto
+
+
 def render_dispositivo(device, parts):
     device_id = device["id"]
-    label = device["rotulo"] or device["titulo"] or device["capitulo"] or f"Dispositivo {device['ordem']}"
-    result = [
-        f'<section class="dispositivo" id="disp-{device_id}">',
-        f'<h2 class="dispositivo-titulo">{html.escape(label)}</h2>',
-    ]
-    if device["status"]:
-        result.append(f'<p class="dispositivo-status">{html.escape(device["status"])}</p>')
+    rotulo = normalizar_rotulo(
+        device["rotulo"] or device["titulo"] or device["capitulo"]
+        or f"Dispositivo {device['ordem']}"
+    )
+    result = [f'<section class="dispositivo" id="disp-{device_id}">']
 
     if parts:
-        for part in parts:
+        if parts and parts[0].get("identificador"):
+            result.append(
+                f'<p class="dispositivo-rotulo-linha">'
+                f'<span class="dispositivo-rotulo">{html.escape(rotulo)}</span></p>'
+            )
+        for index, part in enumerate(parts):
             searchable = {
                 "dispositivo_id": device_id,
-                "rotulo": device["rotulo"],
+                "rotulo": rotulo,
                 "tipo_parte": part["tipo"],
                 "identificador": part["identificador"],
             }
+            ident = normalizar_rotulo(part["identificador"] or "")
+            texto = part["texto"] or ""
+            if index == 0 and part["tipo"] == "caput":
+                texto = tirar_rotulo(texto, rotulo)
             prefix = ""
-            if part["identificador"]:
+            if ident:
                 prefix = (
-                    '<span class="texto-identificador">'
-                    + html.escape(part["identificador"])
+                    '<span class="dispositivo-rotulo-sub">'
+                    + html.escape(ident)
                     + " </span>"
                 )
-            paragraphs_html = body_paragraphs(
-                part["texto"], "texto-paragrafo", searchable
-            )
+            elif index == 0:
+                prefix = (
+                    '<span class="dispositivo-rotulo">'
+                    + html.escape(rotulo)
+                    + " </span>"
+                )
+            paragraphs_html = body_paragraphs(texto, "texto-paragrafo", searchable)
             if paragraphs_html and prefix:
                 paragraphs_html[0] = paragraphs_html[0].replace(
                     ">", ">" + prefix, 1
@@ -98,11 +141,17 @@ def render_dispositivo(device, parts):
     elif device["texto"]:
         searchable = {
             "dispositivo_id": device_id,
-            "rotulo": device["rotulo"],
+            "rotulo": rotulo,
             "tipo_parte": "caput",
             "identificador": "",
         }
-        result.extend(body_paragraphs(device["texto"], "texto-paragrafo", searchable))
+        texto = tirar_rotulo(device["texto"], rotulo)
+        paragraphs_html = body_paragraphs(texto, "texto-paragrafo", searchable)
+        if paragraphs_html:
+            paragraphs_html[0] = paragraphs_html[0].replace(
+                ">", ">" + f'<span class="dispositivo-rotulo">{html.escape(rotulo)}</span> ', 1
+            )
+        result.extend(paragraphs_html)
 
     result.append("</section>")
     return result
@@ -119,11 +168,29 @@ def render_norma(norm, devices, parts_by_device, pending=False):
 
     sections = []
     has_text = False
+    sections.append('<header class="texto-cabecalho">')
+    sections.append(
+        '<p class="texto-ato">%s nº %s</p>'
+        % (html.escape(NORMA_TIPO_LABEL.get(norm["tipo"] or "", (norm["tipo"] or "Norma").replace("_", " ").title())), html.escape(norm["numero"] or ""))
+    )
+    sections.append(
+        '<h1 class="texto-ementa">%s</h1>'
+        % html.escape(norm["ementa"] or norm["id"])
+    )
+    meta = []
+    if norm.get("data"):
+        meta.append("Data: %s" % html.escape(norm["data"]))
+    if norm.get("situacao"):
+        meta.append("Situação: %s" % html.escape((norm["situacao"] or "").capitalize()))
+    if meta:
+        sections.append('<p class="texto-meta">%s</p>' % " · ".join(meta))
+    sections.append("</header>")
+
     if devices:
         sections.append('<nav class="sumario-legislativo" aria-label="Índice da norma">')
         sections.append("<details><summary>Índice de artigos e dispositivos</summary><ol>")
         for device in devices:
-            label = device["rotulo"] or device["titulo"] or device["capitulo"] or f"Dispositivo {device['ordem']}"
+            label = normalizar_rotulo(device["rotulo"] or device["titulo"] or device["capitulo"] or f"Dispositivo {device['ordem']}")
             sections.append(
                 f'<li><a href="#disp-{device["id"]}">{html.escape(label)}</a></li>'
             )
@@ -152,6 +219,21 @@ def render_norma(norm, devices, parts_by_device, pending=False):
 def render_proposicao(prop, justification, devices, parts_by_device):
     sections = []
     has_text = False
+    sections.append('<header class="texto-cabecalho">')
+    sections.append(
+        '<p class="texto-ato">%s %s</p>'
+        % (html.escape(PROP_TIPO_LABEL.get(prop["tipo"] or "", (prop["tipo"] or "Proposição").replace("_", " ").title())), html.escape(prop["identificacao"] or ""))
+    )
+    sections.append(
+        '<h1 class="texto-ementa">%s</h1>'
+        % html.escape(prop.get("ementa") or prop.get("identificacao") or "")
+    )
+    meta = []
+    if prop.get("situacao"):
+        meta.append("Situação: %s" % html.escape((prop["situacao"] or "").capitalize().replace("_", " ")))
+    if meta:
+        sections.append('<p class="texto-meta">%s</p>' % " · ".join(meta))
+    sections.append("</header>")
     if justification:
         paragraphs_html = body_paragraphs(
             justification, "texto-paragrafo proposicao-paragrafo"
@@ -225,7 +307,7 @@ def main():
             ).fetchall()
         }
         props = conn.execute(
-            "SELECT id, identificacao FROM proposicoes ORDER BY ano DESC, id DESC"
+            "SELECT id, identificacao, tipo, situacao, ementa FROM proposicoes ORDER BY ano DESC, id DESC"
         ).fetchall()
     finally:
         conn.close()

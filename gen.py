@@ -1101,21 +1101,16 @@ for n in normas_rows:
     lines.append("")
     lines.append("**%s**" % (ementa if ementa else nid))
     lines.append("")
-    meta = []
-    meta.append("**Tipo:** %s" % tipo_lbl)
-    meta.append("**Número:** %s" % n["numero"])
-    meta.append("**Data:** %s" % n["data"])
-    meta.append("**Situação:** %s" % sit_label)
-    if fonte and fonte.get("arquivo"):
-        meta.append("**Fonte:** %s" % fonte["arquivo"])
-    lines.append(" · ".join(meta))
-    lines.append("")
     if arquivo_pdf:
         lines.append("**Documento original:** [ver PDF](%s/%s)" % (PDF_BASE, arquivo_pdf))
         lines.append("")
     if obs:
         lines.append("> %s" % obs)
         lines.append("")
+
+    fragmento = texto_legal("normas", s)
+    lines.append(fragmento)
+    lines.append("")
 
     if rels:
         lines.append("## Relações com outras normas")
@@ -1152,10 +1147,6 @@ for n in normas_rows:
                 partes.append("“%s”" % clean_ws(a["trecho"]))
             lines.append("- " + " · ".join(partes))
         lines.append("")
-
-    fragmento = texto_legal("normas", s)
-    lines.append(fragmento)
-    lines.append("")
 
     for d in dsps:
         did = d["id"]
