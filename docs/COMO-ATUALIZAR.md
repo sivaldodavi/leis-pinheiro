@@ -90,9 +90,9 @@ e publica o site.
 ## 6. Validar
 
 ```bash
-curl -I https://leis-pinheiro-ema.pages.dev/
-curl -I https://leis-pinheiro-ema.pages.dev/proposicoes/moc-059-2026/
-curl -I https://leis-pinheiro-ema.pages.dev/dados/camara.json
+curl -I https://leis.tecnocivismo.com.br/
+curl -I https://leis.tecnocivismo.com.br/proposicoes/moc-059-2026/
+curl -I https://leis.tecnocivismo.com.br/dados/camara.json
 ```
 
 Confira também:

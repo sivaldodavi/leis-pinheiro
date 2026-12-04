@@ -116,7 +116,7 @@ Desde a migração de dezembro de 2026, o texto integral não fica mais no SQLit
 ## Build e publicação
 
 O repositório está conectado ao projeto `leis-pinheiro` do Cloudflare Pages, que publica
-em <https://leis-pinheiro-ema.pages.dev/> a partir da branch `main`. O PDF não entra no
+em <https://leis.tecnocivismo.com.br/> a partir da branch `main`. O PDF não entra no
 checkout do build.
 
 ## Decisões de arquitetura

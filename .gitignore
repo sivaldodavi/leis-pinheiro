@@ -23,6 +23,9 @@ __pycache__/
 # Logs
 *.log
 
+# Acervo de PDFs (fica no R2, não no Git)
+acervo/
+
 # Local backups
 *.pre-texto
 
